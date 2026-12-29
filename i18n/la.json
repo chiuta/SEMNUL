@@ -1,0 +1,60 @@
+{
+ "tagline": "transitus faciliores et anabathra",
+ "singular": "Punctum",
+ "fields": {
+  "traffic_signals:sound": "Signum sonorum",
+  "tactile_paving": "Pavimentum tactile",
+  "highway": "Genus",
+  "wheelchair": "Aditus sellae rotatili",
+  "operator": "Curator"
+ },
+ "reports": {
+  "ok": "✅ Operatur",
+  "broken": "🔇 Fractum",
+  "blocked": "🚧 Obstructum"
+ },
+ "landing": {
+  "headline": "Sonatne semaphorum? Currit anabathrum?",
+  "lead": "Semaphora sonora, pavimenta tactilia et anabathra publica in Romania, ut in OpenStreetMap notantur, cum nuntiis hominum.",
+  "cards": [
+   [
+    "🦯",
+    "Ad eundum",
+    "Cribra signorum sonororum, pavimenti tactilis et anabathrorum."
+   ],
+   [
+    "🔇",
+    "Vitia hodierna",
+    "Signum mutum aut anabathrum stans in applicatione nuntia."
+   ]
+  ],
+  "faq": [
+   [
+    "Estne index completus?",
+    "Minime. Tantum loci in OpenStreetMap notati apparent; punctum absens non significat rem ipsam deesse."
+   ],
+   [
+    "Pervenitne nuntius ad curiam?",
+    "Minime. Usores applicationis eum vident; ad reficiendum curatorem loci certiorem fac."
+   ]
+  ]
+ },
+ "notice": "Data falsa aut vetusta esse possunt. Numquam applicationi confide ad viam transeundam.",
+ "values": {
+  "yes": "ita",
+  "no": "non",
+  "limited": "ex parte",
+  "incorrect": "vitiosum",
+  "walk": "signum transeundi",
+  "locate": "sonus indicans",
+  "crossing": "transitus",
+  "traffic_signals": "semaphorum",
+  "elevator": "anabathrum",
+  "platform": "crepido"
+ },
+ "filters": {
+  "sound": "🔊 Signum sonorum",
+  "tactile": "🦯 Pavimentum tactile",
+  "lift": "🛗 Anabathra"
+ }
+}

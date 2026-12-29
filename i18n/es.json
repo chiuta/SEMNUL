@@ -1,0 +1,60 @@
+{
+ "tagline": "cruces más fáciles y ascensores",
+ "singular": "Punto",
+ "fields": {
+  "traffic_signals:sound": "Señal acústica",
+  "tactile_paving": "Pavimento táctil",
+  "highway": "Tipo",
+  "wheelchair": "Acceso en silla de ruedas",
+  "operator": "Gestor"
+ },
+ "reports": {
+  "ok": "✅ Funciona",
+  "broken": "🔇 Averiado",
+  "blocked": "🚧 Bloqueado"
+ },
+ "landing": {
+  "headline": "¿Suena el semáforo? ¿Funciona el ascensor?",
+  "lead": "Semáforos acústicos, pavimento táctil y ascensores públicos de Rumanía, según las etiquetas de OpenStreetMap, más los avisos de la gente.",
+  "cards": [
+   [
+    "🦯",
+    "Para desplazarte",
+    "Filtros de señales acústicas, pavimento táctil y ascensores."
+   ],
+   [
+    "🔇",
+    "Averías de hoy",
+    "Informa en la app de un semáforo mudo o un ascensor parado."
+   ]
+  ],
+  "faq": [
+   [
+    "¿La lista está completa?",
+    "No. Solo aparecen los lugares marcados en OpenStreetMap; que falte un punto no significa que falte el elemento."
+   ],
+   [
+    "¿El aviso llega al ayuntamiento?",
+    "No. Lo ven los usuarios de la app; para reparaciones, avisa a quien gestione el lugar."
+   ]
+  ]
+ },
+ "notice": "Los datos pueden ser erróneos o antiguos. Nunca confíes en la app para cruzar una calle.",
+ "values": {
+  "yes": "sí",
+  "no": "no",
+  "limited": "limitado",
+  "incorrect": "incorrecto",
+  "walk": "señal de paso",
+  "locate": "tono de localización",
+  "crossing": "paso de peatones",
+  "traffic_signals": "semáforo",
+  "elevator": "ascensor",
+  "platform": "andén"
+ },
+ "filters": {
+  "sound": "🔊 Señal acústica",
+  "tactile": "🦯 Pavimento táctil",
+  "lift": "🛗 Ascensores"
+ }
+}

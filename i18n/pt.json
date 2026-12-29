@@ -1,0 +1,60 @@
+{
+ "tagline": "travessias e elevadores mais fáceis",
+ "singular": "Ponto",
+ "fields": {
+  "traffic_signals:sound": "Sinal sonoro",
+  "tactile_paving": "Pavimento tátil",
+  "highway": "Tipo",
+  "wheelchair": "Acesso em cadeira de rodas",
+  "operator": "Operador"
+ },
+ "reports": {
+  "ok": "✅ A funcionar",
+  "broken": "🔇 Avariado",
+  "blocked": "🚧 Bloqueado"
+ },
+ "landing": {
+  "headline": "O semáforo apita? O elevador funciona?",
+  "lead": "Semáforos sonoros, pavimento tátil e elevadores públicos na Roménia, tal como marcados no OpenStreetMap, mais os reportes das pessoas.",
+  "cards": [
+   [
+    "🦯",
+    "Deslocações",
+    "Filtros para sinais sonoros, pavimento tátil e elevadores."
+   ],
+   [
+    "🔇",
+    "Avarias de hoje",
+    "Reporta na aplicação um semáforo mudo ou um elevador parado."
+   ]
+  ],
+  "faq": [
+   [
+    "A lista está completa?",
+    "Não. Só aparecem os locais marcados no OpenStreetMap; a falta de um ponto não significa que o equipamento não exista."
+   ],
+   [
+    "O reporte chega à câmara?",
+    "Não. Os utilizadores da aplicação veem-no; para reparações, avisa quem gere o local."
+   ]
+  ]
+ },
+ "notice": "Os dados podem estar errados ou desatualizados. Nunca confies na aplicação para atravessar uma rua.",
+ "values": {
+  "yes": "sim",
+  "no": "não",
+  "limited": "limitado",
+  "incorrect": "incorreto",
+  "walk": "sinal de passagem",
+  "locate": "som localizador",
+  "crossing": "passadeira",
+  "traffic_signals": "semáforos",
+  "elevator": "elevador",
+  "platform": "plataforma"
+ },
+ "filters": {
+  "sound": "🔊 Sinal sonoro",
+  "tactile": "🦯 Piso tátil",
+  "lift": "🛗 Elevadores"
+ }
+}

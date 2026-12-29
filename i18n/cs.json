@@ -1,0 +1,60 @@
+{
+ "tagline": "snazší přecházení a výtahy",
+ "singular": "Bod",
+ "fields": {
+  "traffic_signals:sound": "Zvuková signalizace",
+  "tactile_paving": "Hmatová dlažba",
+  "highway": "Typ",
+  "wheelchair": "Přístup na vozíku",
+  "operator": "Provozovatel"
+ },
+ "reports": {
+  "ok": "✅ Funguje",
+  "broken": "🔇 Porucha",
+  "blocked": "🚧 Zablokováno"
+ },
+ "landing": {
+  "headline": "Pípá semafor? Jezdí výtah?",
+  "lead": "Zvukové semafory, hmatová dlažba a veřejné výtahy v Rumunsku podle značení v OpenStreetMap a hlášení lidí.",
+  "cards": [
+   [
+    "🦯",
+    "Na cestách",
+    "Filtry pro zvukovou signalizaci, hmatovou dlažbu a výtahy."
+   ],
+   [
+    "🔇",
+    "Dnešní závady",
+    "Nahlaste v aplikaci němý semafor nebo stojící výtah."
+   ]
+  ],
+  "faq": [
+   [
+    "Je seznam úplný?",
+    "Ne. Zobrazují se jen místa vyznačená v OpenStreetMap; chybějící bod neznamená, že prvek na místě chybí."
+   ],
+   [
+    "Dostane se hlášení na radnici?",
+    "Ne. Vidí ho uživatelé aplikace; kvůli opravám upozorněte správce místa."
+   ]
+  ]
+ },
+ "notice": "Data mohou být chybná nebo zastaralá. Při přecházení ulice se na aplikaci nikdy nespoléhejte.",
+ "values": {
+  "yes": "ano",
+  "no": "ne",
+  "limited": "omezeně",
+  "incorrect": "nesprávně",
+  "walk": "signál k chůzi",
+  "locate": "orientační tón",
+  "crossing": "přechod",
+  "traffic_signals": "semafor",
+  "elevator": "výtah",
+  "platform": "nástupiště"
+ },
+ "filters": {
+  "sound": "🔊 Zvukový signál",
+  "tactile": "🦯 Hmatová dlažba",
+  "lift": "🛗 Výtahy"
+ }
+}

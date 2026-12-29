@@ -1,0 +1,60 @@
+{
+ "tagline": "kalime më të lehta dhe ashensorë",
+ "singular": "Pikë",
+ "fields": {
+  "traffic_signals:sound": "Sinjal zanor",
+  "tactile_paving": "Shtrim taktil",
+  "highway": "Lloji",
+  "wheelchair": "Qasje me karrocë",
+  "operator": "Operatori"
+ },
+ "reports": {
+  "ok": "✅ Punon",
+  "broken": "🔇 I prishur",
+  "blocked": "🚧 I bllokuar"
+ },
+ "landing": {
+  "headline": "A bie sinjali? A punon ashensori?",
+  "lead": "Semaforë me sinjal zanor, shtrim taktil dhe ashensorë publikë në Rumani, siç janë shënuar në OpenStreetMap, plus raportet e njerëzve.",
+  "cards": [
+   [
+    "🦯",
+    "Për të lëvizur",
+    "Filtra për sinjale zanore, shtrim taktil dhe ashensorë."
+   ],
+   [
+    "🔇",
+    "Defektet e sotme",
+    "Raporto në aplikacion një sinjal të heshtur ose një ashensor të ndalur."
+   ]
+  ],
+  "faq": [
+   [
+    "A është lista e plotë?",
+    "Jo. Shfaqen vetëm vendet e shënuara në OpenStreetMap; mungesa e një pike nuk do të thotë se mungon pajisja."
+   ],
+   [
+    "A i shkon raporti bashkisë?",
+    "Jo. E shohin përdoruesit e aplikacionit; për riparime, njofto atë që e administron vendin."
+   ]
+  ]
+ },
+ "notice": "Të dhënat mund të jenë të gabuara ose të vjetra. Mos u mbështet kurrë te aplikacioni për të kaluar rrugën.",
+ "values": {
+  "yes": "po",
+  "no": "jo",
+  "limited": "e kufizuar",
+  "incorrect": "i pasaktë",
+  "walk": "sinjal kalimi",
+  "locate": "ton orientues",
+  "crossing": "kalim",
+  "traffic_signals": "semafor",
+  "elevator": "ashensor",
+  "platform": "peron"
+ },
+ "filters": {
+  "sound": "🔊 Sinjal zanor",
+  "tactile": "🦯 Shtrim taktil",
+  "lift": "🛗 Ashensorë"
+ }
+}

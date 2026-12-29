@@ -1,0 +1,60 @@
+{
+ "tagline": "lakši prijelazi i dizala",
+ "singular": "Točka",
+ "fields": {
+  "traffic_signals:sound": "Zvučni signal",
+  "tactile_paving": "Taktilne površine",
+  "highway": "Vrsta",
+  "wheelchair": "Pristup kolicima",
+  "operator": "Upravitelj"
+ },
+ "reports": {
+  "ok": "✅ Radi",
+  "broken": "🔇 Pokvareno",
+  "blocked": "🚧 Blokirano"
+ },
+ "landing": {
+  "headline": "Oglašava li se semafor? Radi li dizalo?",
+  "lead": "Zvučni semafori, taktilne površine i javna dizala u Rumunjskoj, kako su označeni u OpenStreetMap, uz prijave ljudi.",
+  "cards": [
+   [
+    "🦯",
+    "Kretanje",
+    "Filtri za zvučne signale, taktilne površine i dizala."
+   ],
+   [
+    "🔇",
+    "Današnji kvarovi",
+    "U aplikaciji prijavi nijemi semafor ili zaustavljeno dizalo."
+   ]
+  ],
+  "faq": [
+   [
+    "Je li popis potpun?",
+    "Ne. Prikazuju se samo mjesta označena u OpenStreetMap; to što točke nema ne znači da nema ni te opreme."
+   ],
+   [
+    "Stiže li prijava gradskoj upravi?",
+    "Ne. Vide je korisnici aplikacije; za popravke obavijesti onoga tko upravlja mjestom."
+   ]
+  ]
+ },
+ "notice": "Podaci mogu biti pogrešni ili zastarjeli. Nikad se ne oslanjaj na aplikaciju pri prelasku ulice.",
+ "values": {
+  "yes": "da",
+  "no": "ne",
+  "limited": "djelomično",
+  "incorrect": "neispravno",
+  "walk": "signal za pješake",
+  "locate": "orijentacijski ton",
+  "crossing": "prijelaz",
+  "traffic_signals": "semafor",
+  "elevator": "dizalo",
+  "platform": "peron"
+ },
+ "filters": {
+  "sound": "🔊 Zvučni signal",
+  "tactile": "🦯 Taktilne površine",
+  "lift": "🛗 Dizala"
+ }
+}

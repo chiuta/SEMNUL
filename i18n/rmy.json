@@ -1,0 +1,60 @@
+{
+ "tagline": "maj lokhe nakhimata thaj liftur",
+ "singular": "Punkto",
+ "fields": {
+  "traffic_signals:sound": "Śunimasqo semnàlo",
+  "tactile_paving": "Taktilno drom",
+  "highway": "Tipo",
+  "wheelchair": "Aresipen rotenqe skaminesa",
+  "operator": "Operatori"
+ },
+ "reports": {
+  "ok": "✅ Kerel buti",
+  "broken": "🔇 Phaglo",
+  "blocked": "🚧 Phandlo"
+ },
+ "landing": {
+  "headline": "Del krlo o semafòro? Phirel o lifto?",
+  "lead": "Semafòrur śunimasqe semnaloça, taktilne droma thaj publikane liftur ande Rumùnia, sar si markome ande OpenStreetMap, thaj e manuśenqe raportură.",
+  "cards": [
+   [
+    "🦯",
+    "Te phires",
+    "Filtrur vaś śunimasqe semnalur, taktilne droma thaj liftur."
+   ],
+   [
+    "🔇",
+    "Avdivesutne phagimata",
+    "Phen ande aplikàcia kana jekh semnàlo na śundǒl vaj jekh lifto ačhilo."
+   ]
+  ],
+  "faq": [
+   [
+    "I lìsta si pherdi?",
+    "Na. Dićhon numa e thana markome ande OpenStreetMap; te falil jekh punkto, na phenel kaj falil i butǐ."
+   ],
+   [
+    "O raporto aresel ande primària?",
+    "Na. E manuśa save labăren i aplikàcia dikhen les; vaś laććharipen, phen e manuśesqe savo ʒanel pal o than."
+   ]
+  ]
+ },
+ "notice": "E datură śaj te aven dośale vaj purane. Ńikana na paćă i aplikàcia kana nakhes o drom.",
+ "values": {
+  "yes": "va",
+  "no": "na",
+  "limited": "xari",
+  "incorrect": "na vorta",
+  "walk": "nakhimasqo semnàlo",
+  "locate": "arakhimasqo krlo",
+  "crossing": "dromesqo nakhipen",
+  "traffic_signals": "semafòro",
+  "elevator": "lifto",
+  "platform": "peròno"
+ },
+ "filters": {
+  "sound": "🔊 Śunimasqo semnàlo",
+  "tactile": "🦯 Taktilno drom",
+  "lift": "🛗 Liftur"
+ }
+}

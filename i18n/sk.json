@@ -1,0 +1,60 @@
+{
+ "tagline": "jednoduchšie priechody a výťahy",
+ "singular": "Miesto",
+ "fields": {
+  "traffic_signals:sound": "Zvuková signalizácia",
+  "tactile_paving": "Dlažba pre nevidiacich",
+  "highway": "Typ",
+  "wheelchair": "Prístup na vozíku",
+  "operator": "Správca"
+ },
+ "reports": {
+  "ok": "✅ Funguje",
+  "broken": "🔇 Pokazené",
+  "blocked": "🚧 Zablokované"
+ },
+ "landing": {
+  "headline": "Pípa semafor? Chodí výťah?",
+  "lead": "Semafory so zvukovou signalizáciou, dlažba pre nevidiacich a verejné výťahy v Rumunsku tak, ako sú označené v OpenStreetMap, plus hlásenia ľudí.",
+  "cards": [
+   [
+    "🦯",
+    "Pohyb po meste",
+    "Filtre pre zvukovú signalizáciu, dlažbu pre nevidiacich a výťahy."
+   ],
+   [
+    "🔇",
+    "Dnešné poruchy",
+    "Nemý semafor alebo stojaci výťah nahlás v aplikácii."
+   ]
+  ],
+  "faq": [
+   [
+    "Je zoznam úplný?",
+    "Nie. Zobrazujú sa len miesta označené v OpenStreetMap; chýbajúci bod neznamená, že tam dané vybavenie nie je."
+   ],
+   [
+    "Dostane sa hlásenie na mestský úrad?",
+    "Nie. Vidia ho používatelia aplikácie; o opravu požiadaj správcu miesta."
+   ]
+  ]
+ },
+ "notice": "Údaje môžu byť chybné alebo zastarané. Pri prechádzaní cez cestu sa nikdy nespoliehaj na aplikáciu.",
+ "values": {
+  "yes": "áno",
+  "no": "nie",
+  "limited": "obmedzene",
+  "incorrect": "nesprávne",
+  "walk": "signál voľno",
+  "locate": "orientačný tón",
+  "crossing": "priechod pre chodcov",
+  "traffic_signals": "semafor",
+  "elevator": "výťah",
+  "platform": "nástupište"
+ },
+ "filters": {
+  "sound": "🔊 Zvukový signál",
+  "tactile": "🦯 Vodiace prvky",
+  "lift": "🛗 Výťahy"
+ }
+}

@@ -1,0 +1,60 @@
+{
+ "tagline": "daha kolay geçişler ve asansörler",
+ "singular": "Nokta",
+ "fields": {
+  "traffic_signals:sound": "Sesli sinyal",
+  "tactile_paving": "Hissedilebilir yüzey",
+  "highway": "Tür",
+  "wheelchair": "Tekerlekli sandalye erişimi",
+  "operator": "İşletmeci"
+ },
+ "reports": {
+  "ok": "✅ Çalışıyor",
+  "broken": "🔇 Bozuk",
+  "blocked": "🚧 Engellenmiş"
+ },
+ "landing": {
+  "headline": "Sinyal ses veriyor mu? Asansör çalışıyor mu?",
+  "lead": "Romanya'daki sesli trafik sinyalleri, hissedilebilir yüzeyler ve umumi asansörler; OpenStreetMap'te etiketlendiği gibi, insanların bildirimleriyle.",
+  "cards": [
+   [
+    "🦯",
+    "Yol bulma",
+    "Sesli sinyal, hissedilebilir yüzey ve asansör filtreleri."
+   ],
+   [
+    "🔇",
+    "Bugünkü arızalar",
+    "Susan bir sinyali ya da duran bir asansörü uygulamadan bildir."
+   ]
+  ],
+  "faq": [
+   [
+    "Liste tam mı?",
+    "Hayır. Yalnızca OpenStreetMap'te etiketlenen yerler görünür; bir noktanın olmaması o donanımın olmadığı anlamına gelmez."
+   ],
+   [
+    "Bildirim belediyeye ulaşır mı?",
+    "Hayır. Uygulama kullanıcıları görür; onarım için yeri işleten kuruma haber ver."
+   ]
+  ]
+ },
+ "notice": "Veriler yanlış ya da eski olabilir. Karşıdan karşıya geçerken asla uygulamaya güvenme.",
+ "values": {
+  "yes": "evet",
+  "no": "hayır",
+  "limited": "kısıtlı",
+  "incorrect": "hatalı",
+  "walk": "yaya geç sinyali",
+  "locate": "yer bulma sesi",
+  "crossing": "yaya geçidi",
+  "traffic_signals": "trafik ışığı",
+  "elevator": "asansör",
+  "platform": "peron"
+ },
+ "filters": {
+  "sound": "🔊 Sesli sinyal",
+  "tactile": "🦯 Hissedilebilir yüzey",
+  "lift": "🛗 Asansörler"
+ }
+}

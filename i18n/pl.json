@@ -1,0 +1,60 @@
+{
+ "tagline": "łatwiejsze przejścia i windy",
+ "singular": "Punkt",
+ "fields": {
+  "traffic_signals:sound": "Sygnał dźwiękowy",
+  "tactile_paving": "Ścieżka dotykowa",
+  "highway": "Typ",
+  "wheelchair": "Dostęp dla wózków",
+  "operator": "Zarządca"
+ },
+ "reports": {
+  "ok": "✅ Działa",
+  "broken": "🔇 Zepsute",
+  "blocked": "🚧 Zablokowane"
+ },
+ "landing": {
+  "headline": "Sygnalizator piszczy? Winda działa?",
+  "lead": "Sygnalizacja dźwiękowa, nawierzchnie dotykowe i publiczne windy w Rumunii, tak jak oznaczono je w OpenStreetMap, plus zgłoszenia ludzi.",
+  "cards": [
+   [
+    "🦯",
+    "Poruszanie się",
+    "Filtry dla sygnałów dźwiękowych, ścieżek dotykowych i wind."
+   ],
+   [
+    "🔇",
+    "Dzisiejsze usterki",
+    "Zgłoś w aplikacji milczący sygnalizator lub stojącą windę."
+   ]
+  ],
+  "faq": [
+   [
+    "Czy lista jest kompletna?",
+    "Nie. Widać tylko miejsca oznaczone w OpenStreetMap; brak punktu nie oznacza braku udogodnienia."
+   ],
+   [
+    "Czy zgłoszenie trafia do urzędu miasta?",
+    "Nie. Widzą je użytkownicy aplikacji; w sprawie napraw powiadom zarządcę miejsca."
+   ]
+  ]
+ },
+ "notice": "Dane mogą być błędne lub nieaktualne. Nigdy nie polegaj na aplikacji, przechodząc przez ulicę.",
+ "values": {
+  "yes": "tak",
+  "no": "nie",
+  "limited": "częściowo",
+  "incorrect": "nieprawidłowe",
+  "walk": "sygnał przejścia",
+  "locate": "sygnał lokalizacyjny",
+  "crossing": "przejście dla pieszych",
+  "traffic_signals": "sygnalizacja świetlna",
+  "elevator": "winda",
+  "platform": "peron"
+ },
+ "filters": {
+  "sound": "🔊 Sygnał dźwiękowy",
+  "tactile": "🦯 Ścieżka dotykowa",
+  "lift": "🛗 Windy"
+ }
+}

@@ -1,0 +1,60 @@
+{
+ "tagline": "attraversamenti e ascensori più facili",
+ "singular": "Punto",
+ "fields": {
+  "traffic_signals:sound": "Segnale acustico",
+  "tactile_paving": "Percorso tattile",
+  "highway": "Tipo",
+  "wheelchair": "Accesso in carrozzina",
+  "operator": "Gestore"
+ },
+ "reports": {
+  "ok": "✅ Funziona",
+  "broken": "🔇 Guasto",
+  "blocked": "🚧 Bloccato"
+ },
+ "landing": {
+  "headline": "Il semaforo suona? L’ascensore va?",
+  "lead": "Semafori acustici, percorsi tattili e ascensori pubblici in Romania, come indicati in OpenStreetMap, più le segnalazioni delle persone.",
+  "cards": [
+   [
+    "🦯",
+    "Per muoversi",
+    "Filtri per segnali acustici, percorsi tattili e ascensori."
+   ],
+   [
+    "🔇",
+    "Guasti di oggi",
+    "Segnala nell’app un semaforo muto o un ascensore fermo."
+   ]
+  ],
+  "faq": [
+   [
+    "L’elenco è completo?",
+    "No. Compaiono solo i luoghi indicati in OpenStreetMap; se un punto manca, non significa che il dispositivo non ci sia."
+   ],
+   [
+    "La segnalazione arriva al municipio?",
+    "No. La vedono gli utenti dell’app; per le riparazioni, avvisa chi gestisce il luogo."
+   ]
+  ]
+ },
+ "notice": "I dati possono essere sbagliati o vecchi. Non affidarti mai all’app per attraversare la strada.",
+ "values": {
+  "yes": "sì",
+  "no": "no",
+  "limited": "parziale",
+  "incorrect": "non corretto",
+  "walk": "segnale di via libera",
+  "locate": "tono di localizzazione",
+  "crossing": "attraversamento",
+  "traffic_signals": "semaforo",
+  "elevator": "ascensore",
+  "platform": "banchina"
+ },
+ "filters": {
+  "sound": "🔊 Segnale acustico",
+  "tactile": "🦯 Percorso tattile",
+  "lift": "🛗 Ascensori"
+ }
+}

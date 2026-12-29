@@ -1,0 +1,60 @@
+{
+ "tagline": "pli facilaj transirejoj kaj liftoj",
+ "singular": "Punkto",
+ "fields": {
+  "traffic_signals:sound": "Sona signalo",
+  "tactile_paving": "Palpebla pavimo",
+  "highway": "Speco",
+  "wheelchair": "Rulseĝa aliro",
+  "operator": "Funkciiganto"
+ },
+ "reports": {
+  "ok": "✅ Funkcias",
+  "broken": "🔇 Difektita",
+  "blocked": "🚧 Barita"
+ },
+ "landing": {
+  "headline": "Ĉu la signalo sonas? Ĉu la lifto funkcias?",
+  "lead": "Sonaj trafiklumoj, palpebla pavimo kaj publikaj liftoj en Rumanio, kiel markite en OpenStreetMap, plus raportoj de homoj.",
+  "cards": [
+   [
+    "🦯",
+    "Moviĝado",
+    "Filtriloj por sonaj signaloj, palpebla pavimo kaj liftoj."
+   ],
+   [
+    "🔇",
+    "Hodiaŭaj paneoj",
+    "Raportu en la aplikaĵo mutan signalon aŭ haltintan lifton."
+   ]
+  ],
+  "faq": [
+   [
+    "Ĉu la listo estas kompleta?",
+    "Ne. Aperas nur lokoj markitaj en OpenStreetMap; manko de punkto ne signifas, ke la ekipaĵo mankas."
+   ],
+   [
+    "Ĉu raporto atingas la urbodomon?",
+    "Ne. Uzantoj de la aplikaĵo vidas ĝin; por riparoj informu tiun, kiu administras la lokon."
+   ]
+  ]
+ },
+ "notice": "La datumoj povas esti eraraj aŭ malnovaj. Neniam fidu la aplikaĵon por transiri straton.",
+ "values": {
+  "yes": "jes",
+  "no": "ne",
+  "limited": "parte",
+  "incorrect": "malĝusta",
+  "walk": "signalo por transiri",
+  "locate": "lokiga tono",
+  "crossing": "transirejo",
+  "traffic_signals": "trafiklumoj",
+  "elevator": "lifto",
+  "platform": "kajo"
+ },
+ "filters": {
+  "sound": "🔊 Sona signalo",
+  "tactile": "🦯 Palpebla pavimo",
+  "lift": "🛗 Liftoj"
+ }
+}

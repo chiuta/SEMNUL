@@ -1,0 +1,60 @@
+{
+ "tagline": "更易通行的路口和电梯",
+ "singular": "地点",
+ "fields": {
+  "traffic_signals:sound": "声响信号",
+  "tactile_paving": "盲道",
+  "highway": "类型",
+  "wheelchair": "轮椅通行",
+  "operator": "管理方"
+ },
+ "reports": {
+  "ok": "✅ 正常",
+  "broken": "🔇 故障",
+  "blocked": "🚧 受阻"
+ },
+ "landing": {
+  "headline": "信号灯有提示音吗？电梯在运行吗？",
+  "lead": "罗马尼亚的有声交通信号灯、盲道和公共电梯（按 OpenStreetMap 标注），附用户报告。",
+  "cards": [
+   [
+    "🦯",
+    "出行",
+    "按声响信号、盲道和电梯筛选。"
+   ],
+   [
+    "🔇",
+    "今天的故障",
+    "在应用中报告无声的信号灯或停运的电梯。"
+   ]
+  ],
+  "faq": [
+   [
+    "列表完整吗？",
+    "不完整。只显示 OpenStreetMap 中标注的地点；地图上没有某个点，不代表没有该设施。"
+   ],
+   [
+    "报告会传到市政厅吗？",
+    "不会。应用用户可以看到；如需维修，请通知管理方。"
+   ]
+  ]
+ },
+ "notice": "数据可能有误或过时。过马路时切勿依赖本应用。",
+ "values": {
+  "yes": "是",
+  "no": "否",
+  "limited": "部分",
+  "incorrect": "不规范",
+  "walk": "通行提示音",
+  "locate": "定位提示音",
+  "crossing": "人行横道",
+  "traffic_signals": "红绿灯",
+  "elevator": "电梯",
+  "platform": "站台"
+ },
+ "filters": {
+  "sound": "🔊 声响信号",
+  "tactile": "🦯 盲道",
+  "lift": "🛗 电梯"
+ }
+}

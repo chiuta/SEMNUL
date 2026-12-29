@@ -1,0 +1,60 @@
+{
+ "tagline": "qolaylaştırılğan keçitler ve liftler",
+ "singular": "Noqta",
+ "fields": {
+  "traffic_signals:sound": "Sesli signal",
+  "tactile_paving": "Taktil yol",
+  "highway": "Çeşit",
+  "wheelchair": "Tegerekli kürsünen irişim",
+  "operator": "İşletici"
+ },
+ "reports": {
+  "ok": "✅ Çalışa",
+  "broken": "🔇 Bozuq",
+  "blocked": "🚧 Qapatılğan"
+ },
+ "landing": {
+  "headline": "Svetofor ses beremi? Lift çalışamı?",
+  "lead": "Romaniyada sesli svetoforlar, taktil yollar ve umumiy liftler, OpenStreetMap'te belgilengeni kibi, ve insanlarnıñ haberleri.",
+  "cards": [
+   [
+    "🦯",
+    "Yürmek içün",
+    "Sesli signal, taktil yol ve lift süzgüçleri."
+   ],
+   [
+    "🔇",
+    "Bugünki arızalar",
+    "Sessiz signalnı yaki toqtağan liftni programmada bildir."
+   ]
+  ],
+  "faq": [
+   [
+    "Cedvel tolumı?",
+    "Yoq. Tek OpenStreetMap'te belgilengen yerler körüne; noqtanıñ olmaması o qolaylıqnıñ yoqlığını bildirmey."
+   ],
+   [
+    "Haber belediyege bara mı?",
+    "Yoq. Onı programma qullanıcıları köre; tamir içün yerni işletkenge bildir."
+   ]
+  ]
+ },
+ "notice": "Malümat yañlış yaki eski olmaq mümkün. Soqaqnı keçkende iç bir vaqıt programmağa güvenme.",
+ "values": {
+  "yes": "ebet",
+  "no": "yoq",
+  "limited": "qısmen",
+  "incorrect": "yañlış",
+  "walk": "keçüv signalı",
+  "locate": "yer bildirgen ses",
+  "crossing": "piyade keçidi",
+  "traffic_signals": "svetofor",
+  "elevator": "lift",
+  "platform": "platforma"
+ },
+ "filters": {
+  "sound": "🔊 Sesli signal",
+  "tactile": "🦯 Taktil yol",
+  "lift": "🛗 Liftler"
+ }
+}
