@@ -1,0 +1,330 @@
+{
+  "id": "semnul",
+  "name": "SEMNUL",
+  "tagline": "treceri și lifturi mai ușor de folosit",
+  "singular": "Punct",
+  "icon": "🚦",
+  "color": "#4a148c",
+  "data": "https://chiuta.ro/vatra-date/semnul/",
+  "tag": "vatra-semnul",
+  "version": "0.6.0",
+  "notice": "Datele pot fi greșite sau vechi. Nu traversa bazându-te pe aplicație.",
+  "fields": {
+    "traffic_signals:sound": "Semnal acustic",
+    "tactile_paving": "Pavaj tactil",
+    "highway": "Tip",
+    "wheelchair": "Acces cu scaun rulant",
+    "operator": "Administrator"
+  },
+  "values": {
+    "yes": "da",
+    "no": "nu",
+    "limited": "parțial",
+    "incorrect": "necorespunzător",
+    "walk": "semnal de trecere",
+    "locate": "ton de localizare",
+    "crossing": "trecere de pietoni",
+    "traffic_signals": "semafor",
+    "elevator": "lift",
+    "platform": "peron"
+  },
+  "reports": {
+    "ok": "✅ Funcționează",
+    "broken": "🔇 Defect",
+    "blocked": "🚧 Blocat"
+  },
+  "bad": [
+    "broken",
+    "blocked"
+  ],
+  "filters": [
+    {
+      "id": "sound",
+      "tag": "traffic_signals:sound",
+      "has": true,
+      "label": "🔊 Semnal acustic"
+    },
+    {
+      "id": "tactile",
+      "tag": "tactile_paving",
+      "value": "yes",
+      "label": "🦯 Pavaj tactil"
+    },
+    {
+      "id": "lift",
+      "tag": "highway",
+      "value": "elevator",
+      "label": "🛗 Lifturi"
+    }
+  ],
+  "i18n": {
+    "en": {
+      "tagline": "easier crossings and lifts",
+      "singular": "Point",
+      "fields": {
+        "traffic_signals:sound": "Audible signal",
+        "tactile_paving": "Tactile paving",
+        "highway": "Type",
+        "wheelchair": "Wheelchair access",
+        "operator": "Operator"
+      },
+      "values": {
+        "yes": "yes",
+        "no": "no",
+        "limited": "limited",
+        "incorrect": "incorrect",
+        "walk": "walk signal",
+        "locate": "locator tone",
+        "crossing": "crossing",
+        "traffic_signals": "traffic lights",
+        "elevator": "lift",
+        "platform": "platform"
+      },
+      "reports": {
+        "ok": "✅ Working",
+        "broken": "🔇 Broken",
+        "blocked": "🚧 Blocked"
+      },
+      "filters": {
+        "sound": "🔊 Audible signal",
+        "tactile": "🦯 Tactile paving",
+        "lift": "🛗 Lifts"
+      },
+      "notice": "Data may be wrong or old. Never rely on the app to cross a street."
+    },
+    "hu": {
+      "tagline": "könnyebben használható átkelők és liftek",
+      "singular": "Pont",
+      "fields": {
+        "traffic_signals:sound": "Hangjelzés",
+        "tactile_paving": "Vezetősáv",
+        "highway": "Típus",
+        "wheelchair": "Kerekesszékkel",
+        "operator": "Üzemeltető"
+      },
+      "values": {
+        "yes": "igen",
+        "no": "nem",
+        "limited": "részben",
+        "incorrect": "hibás",
+        "walk": "zöld jelzés",
+        "locate": "helyjelző hang",
+        "crossing": "gyalogátkelő",
+        "traffic_signals": "jelzőlámpa",
+        "elevator": "lift",
+        "platform": "peron"
+      },
+      "reports": {
+        "ok": "✅ Működik",
+        "broken": "🔇 Hibás",
+        "blocked": "🚧 Elzárva"
+      },
+      "filters": {
+        "sound": "🔊 Hangjelzés",
+        "tactile": "🦯 Vezetősáv",
+        "lift": "🛗 Liftek"
+      },
+      "notice": "Az adatok hibásak vagy régiek lehetnek. Átkeléskor ne hagyatkozz az alkalmazásra."
+    },
+    "de": {
+      "tagline": "leichter nutzbare Überwege und Aufzüge",
+      "singular": "Punkt",
+      "fields": {
+        "traffic_signals:sound": "Akustisches Signal",
+        "tactile_paving": "Blindenleitsystem",
+        "highway": "Art",
+        "wheelchair": "Rollstuhlzugang",
+        "operator": "Betreiber"
+      },
+      "values": {
+        "yes": "ja",
+        "no": "nein",
+        "limited": "eingeschränkt",
+        "incorrect": "fehlerhaft",
+        "walk": "Gehsignal",
+        "locate": "Orientierungston",
+        "crossing": "Überweg",
+        "traffic_signals": "Ampel",
+        "elevator": "Aufzug",
+        "platform": "Bahnsteig"
+      },
+      "reports": {
+        "ok": "✅ Funktioniert",
+        "broken": "🔇 Defekt",
+        "blocked": "🚧 Blockiert"
+      },
+      "filters": {
+        "sound": "🔊 Tonsignal",
+        "tactile": "🦯 Leitstreifen",
+        "lift": "🛗 Aufzüge"
+      },
+      "notice": "Daten können falsch oder veraltet sein. Verlass dich beim Überqueren nie auf die App."
+    },
+    "fr": {
+      "tagline": "traversées et ascenseurs plus faciles",
+      "singular": "Point",
+      "fields": {
+        "traffic_signals:sound": "Signal sonore",
+        "tactile_paving": "Bande podotactile",
+        "highway": "Type",
+        "wheelchair": "Accès fauteuil",
+        "operator": "Exploitant"
+      },
+      "values": {
+        "yes": "oui",
+        "no": "non",
+        "limited": "partiel",
+        "incorrect": "non conforme",
+        "walk": "signal de passage",
+        "locate": "son de repérage",
+        "crossing": "passage piéton",
+        "traffic_signals": "feux",
+        "elevator": "ascenseur",
+        "platform": "quai"
+      },
+      "reports": {
+        "ok": "✅ Fonctionne",
+        "broken": "🔇 En panne",
+        "blocked": "🚧 Bloqué"
+      },
+      "filters": {
+        "sound": "🔊 Sonore",
+        "tactile": "🦯 Podotactile",
+        "lift": "🛗 Ascenseurs"
+      },
+      "notice": "Les données peuvent être fausses ou anciennes. Ne vous fiez pas à l’application pour traverser."
+    }
+  },
+  "landing": {
+    "ro": {
+      "headline": "Sună semaforul? Merge liftul?",
+      "lead": "Semafoare cu semnal acustic, pavaj tactil și lifturi publice din România, așa cum sunt marcate în OpenStreetMap, plus ce raportează oamenii.",
+      "cards": [
+        [
+          "🦯",
+          "Pentru deplasare",
+          "Filtre pentru semnal acustic, pavaj tactil și lifturi."
+        ],
+        [
+          "🔇",
+          "Defecte de azi",
+          "Un semnal mut sau un lift oprit se poate raporta din aplicație."
+        ]
+      ],
+      "faq": [
+        [
+          "Lista e completă?",
+          "Nu. Apar doar locurile marcate în OpenStreetMap; lipsa unui punct nu înseamnă că dotarea lipsește."
+        ],
+        [
+          "Raportul ajunge la primărie?",
+          "Nu. Este vizibil utilizatorilor aplicației; pentru reparații sesizează administratorul."
+        ]
+      ]
+    },
+    "en": {
+      "headline": "Does the signal beep? Is the lift running?",
+      "lead": "Audible traffic signals, tactile paving and public lifts in Romania, as tagged in OpenStreetMap, plus people’s reports.",
+      "cards": [
+        [
+          "🦯",
+          "Getting around",
+          "Filters for audible signals, tactile paving and lifts."
+        ],
+        [
+          "🔇",
+          "Today’s faults",
+          "Report a silent signal or a stopped lift in the app."
+        ]
+      ],
+      "faq": [
+        [
+          "Is the list complete?",
+          "No. Only places tagged in OpenStreetMap appear; a missing point does not mean the feature is missing."
+        ],
+        [
+          "Does a report reach the city hall?",
+          "No. App users see it; for repairs, notify whoever runs the place."
+        ]
+      ]
+    },
+    "hu": {
+      "headline": "Sípol a lámpa? Jár a lift?",
+      "lead": "Hangjelzéses lámpák, vezetősávok és nyilvános liftek Romániában az OpenStreetMap jelölései szerint, jelentésekkel.",
+      "cards": [
+        [
+          "🦯",
+          "Közlekedéshez",
+          "Szűrők hangjelzésre, vezetősávra és liftre."
+        ],
+        [
+          "🔇",
+          "Mai hibák",
+          "Néma jelzés vagy álló lift jelenthető az alkalmazásban."
+        ]
+      ],
+      "faq": [
+        [
+          "Teljes a lista?",
+          "Nem. Csak az OpenStreetMapben jelölt helyek látszanak; a hiányzó pont nem jelenti, hogy nincs ott semmi."
+        ],
+        [
+          "Eljut a jelentés a polgármesteri hivatalhoz?",
+          "Nem. A felhasználók látják; javításért szólj az üzemeltetőnek."
+        ]
+      ]
+    },
+    "de": {
+      "headline": "Piept die Ampel? Fährt der Aufzug?",
+      "lead": "Ampeln mit Tonsignal, Leitstreifen und öffentliche Aufzüge in Rumänien laut OpenStreetMap, dazu Meldungen.",
+      "cards": [
+        [
+          "🦯",
+          "Unterwegs",
+          "Filter für Tonsignale, Leitstreifen und Aufzüge."
+        ],
+        [
+          "🔇",
+          "Defekte heute",
+          "Stumme Ampeln oder stehende Aufzüge in der App melden."
+        ]
+      ],
+      "faq": [
+        [
+          "Ist die Liste vollständig?",
+          "Nein. Nur in OpenStreetMap erfasste Orte erscheinen; ein fehlender Punkt heißt nicht, dass es nichts gibt."
+        ],
+        [
+          "Erreicht die Meldung die Stadtverwaltung?",
+          "Nein. App-Nutzer sehen sie; für Reparaturen den Betreiber informieren."
+        ]
+      ]
+    },
+    "fr": {
+      "headline": "Le feu sonne-t-il ? L’ascenseur marche-t-il ?",
+      "lead": "Feux sonores, bandes podotactiles et ascenseurs publics en Roumanie selon OpenStreetMap, avec les signalements.",
+      "cards": [
+        [
+          "🦯",
+          "Se déplacer",
+          "Filtres pour les signaux sonores, le podotactile et les ascenseurs."
+        ],
+        [
+          "🔇",
+          "Pannes du jour",
+          "Signalez un feu muet ou un ascenseur arrêté."
+        ]
+      ],
+      "faq": [
+        [
+          "La liste est-elle complète ?",
+          "Non. Seuls les lieux cartographiés apparaissent ; un point absent ne prouve pas l’absence d’équipement."
+        ],
+        [
+          "La mairie reçoit-elle le signalement ?",
+          "Non. Les utilisateurs le voient ; pour réparer, prévenez le gestionnaire."
+        ]
+      ]
+    }
+  }
+}
