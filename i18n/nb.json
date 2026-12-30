@@ -1,0 +1,60 @@
+{
+ "tagline": "enklere gangfelt og heiser",
+ "singular": "Punkt",
+ "fields": {
+  "traffic_signals:sound": "Lydsignal",
+  "tactile_paving": "Ledelinjer",
+  "highway": "Type",
+  "wheelchair": "Rullestoltilgang",
+  "operator": "Operatør"
+ },
+ "reports": {
+  "ok": "✅ Virker",
+  "broken": "🔇 Ødelagt",
+  "blocked": "🚧 Sperret"
+ },
+ "landing": {
+  "headline": "Piper signalet? Går heisen?",
+  "lead": "Trafikklys med lydsignal, ledelinjer og offentlige heiser i Romania, slik de er merket i OpenStreetMap, pluss folks rapporter.",
+  "cards": [
+   [
+    "🦯",
+    "Å komme seg rundt",
+    "Filtre for lydsignaler, ledelinjer og heiser."
+   ],
+   [
+    "🔇",
+    "Dagens feil",
+    "Meld fra i appen om et stumt signal eller en heis som står."
+   ]
+  ],
+  "faq": [
+   [
+    "Er listen komplett?",
+    "Nei. Bare steder merket i OpenStreetMap vises; at et punkt mangler, betyr ikke at tilbudet mangler."
+   ],
+   [
+    "Når en rapport fram til kommunen?",
+    "Nei. Appens brukere ser det; for reparasjoner må du varsle den som driver stedet."
+   ]
+  ]
+ },
+ "notice": "Dataene kan være feil eller gamle. Stol aldri på appen når du skal krysse en gate.",
+ "values": {
+  "yes": "ja",
+  "no": "nei",
+  "limited": "begrenset",
+  "incorrect": "feil",
+  "walk": "gangsignal",
+  "locate": "lokaliseringstone",
+  "crossing": "gangfelt",
+  "traffic_signals": "trafikklys",
+  "elevator": "heis",
+  "platform": "plattform"
+ },
+ "filters": {
+  "sound": "🔊 Lydsignal",
+  "tactile": "🦯 Ledelinjer",
+  "lift": "🛗 Heiser"
+ }
+}

@@ -1,0 +1,60 @@
+{
+ "tagline": "mas madaling tawiran at elevator",
+ "singular": "Punto",
+ "fields": {
+  "traffic_signals:sound": "Tunog na hudyat",
+  "tactile_paving": "Tactile paving",
+  "highway": "Uri",
+  "wheelchair": "Access sa wheelchair",
+  "operator": "Operator"
+ },
+ "reports": {
+  "ok": "✅ Gumagana",
+  "broken": "🔇 Sira",
+  "blocked": "🚧 Nakaharang"
+ },
+ "landing": {
+  "headline": "Tumutunog ba ang hudyat? Gumagana ba ang elevator?",
+  "lead": "Mga traffic signal na may tunog, tactile paving at pampublikong elevator sa Romania, ayon sa pagkaka-tag sa OpenStreetMap, at mga ulat ng tao.",
+  "cards": [
+   [
+    "🦯",
+    "Paglilibot",
+    "Mga filter para sa tunog na hudyat, tactile paving at elevator."
+   ],
+   [
+    "🔇",
+    "Mga sira ngayon",
+    "Iulat sa app ang tahimik na hudyat o huminto na elevator."
+   ]
+  ],
+  "faq": [
+   [
+    "Kumpleto ba ang listahan?",
+    "Hindi. Mga lugar lang na naka-tag sa OpenStreetMap ang lumalabas; ang kawalan ng punto ay hindi nangangahulugang wala ang tampok."
+   ],
+   [
+    "Umaabot ba sa munisipyo ang ulat?",
+    "Hindi. Mga user ng app ang nakakakita nito; para sa pagkukumpuni, abisuhan ang namamahala ng lugar."
+   ]
+  ]
+ },
+ "notice": "Maaaring mali o luma ang datos. Huwag kailanman umasa sa app sa pagtawid ng kalye.",
+ "values": {
+  "yes": "oo",
+  "no": "hindi",
+  "limited": "limitado",
+  "incorrect": "mali",
+  "walk": "hudyat sa pagtawid",
+  "locate": "tunog na panturo ng lokasyon",
+  "crossing": "tawiran",
+  "traffic_signals": "ilaw-trapiko",
+  "elevator": "elevator",
+  "platform": "plataporma"
+ },
+ "filters": {
+  "sound": "🔊 Tunog na hudyat",
+  "tactile": "🦯 Tactile paving",
+  "lift": "🛗 Mga elevator"
+ }
+}
