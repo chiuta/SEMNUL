@@ -1,0 +1,60 @@
+{
+ "tagline": "méi einfach Iwwergäng a Liften",
+ "singular": "Punkt",
+ "fields": {
+  "traffic_signals:sound": "Akustescht Signal",
+  "tactile_paving": "Leetsystem um Buedem",
+  "highway": "Typ",
+  "wheelchair": "Zougang mam Rollstull",
+  "operator": "Bedreiwer"
+ },
+ "reports": {
+  "ok": "✅ Funktionéiert",
+  "broken": "🔇 Futti",
+  "blocked": "🚧 Blockéiert"
+ },
+ "landing": {
+  "headline": "Piipst d'Signal? Fiert de Lift?",
+  "lead": "Akustesch Verkéiersluuchten, Leetsystemer um Buedem an ëffentlech Liften a Rumänien, wéi an OpenStreetMap agedroen, plus d'Meldunge vun de Leit.",
+  "cards": [
+   [
+    "🦯",
+    "Ënnerwee sinn",
+    "Filtere fir akustesch Signaler, Leetsystemer a Liften."
+   ],
+   [
+    "🔇",
+    "Pannen vun haut",
+    "Mellt an der App e stommt Signal oder e Lift, dee steet."
+   ]
+  ],
+  "faq": [
+   [
+    "Ass d'Lëscht komplett?",
+    "Nee. Nëmme Plazen, déi an OpenStreetMap agedroe sinn, ginn ugewisen; wann e Punkt feelt, heescht dat net, datt d'Ariichtung feelt."
+   ],
+   [
+    "Kënnt eng Meldung op der Gemeng un?",
+    "Nee. D'Benotzer vun der App gesinn et; fir Reparature sot deem Bescheed, deen d'Plaz bedreift."
+   ]
+  ]
+ },
+ "notice": "D'Date kënne falsch oder al sinn. Verloosst Iech ni op d'App, fir iwwer eng Strooss ze goen.",
+ "values": {
+  "yes": "jo",
+  "no": "nee",
+  "limited": "limitéiert",
+  "incorrect": "net korrekt",
+  "walk": "Signal fir ze goen",
+  "locate": "Orientéierungstoun",
+  "crossing": "Iwwergank",
+  "traffic_signals": "Verkéiersluuchten",
+  "elevator": "Lift",
+  "platform": "Perron"
+ },
+ "filters": {
+  "sound": "🔊 Akustescht Signal",
+  "tactile": "🦯 Leetsystem um Buedem",
+  "lift": "🛗 Liften"
+ }
+}

@@ -1,0 +1,60 @@
+{
+ "tagline": "meelaha fudud ee laga gudbo iyo wiishashka",
+ "singular": "Bar",
+ "fields": {
+  "traffic_signals:sound": "Calaamad cod leh",
+  "tactile_paving": "Sagxad taabasho leh (tilmaamaha indhoolaha)",
+  "highway": "Nooca",
+  "wheelchair": "Gelitaanka kursiga curyaanka",
+  "operator": "Hawlwadeenka"
+ },
+ "reports": {
+  "ok": "✅ Wuu shaqeynayaa",
+  "broken": "🔇 Jaban",
+  "blocked": "🚧 Xiran"
+ },
+ "landing": {
+  "headline": "Calaamaddu ma dhawaaqdaa? Wiishku ma shaqeynayaa?",
+  "lead": "Calaamadaha taraafikada ee codka leh, sagxadda taabashada leh iyo wiishashka dadweynaha ee Romania, sida ay ugu calaamadsan yihiin OpenStreetMap, iyo warbixinnada dadka.",
+  "cards": [
+   [
+    "🦯",
+    "Isu socodka",
+    "Shaandhooyin calaamadaha codka leh, sagxadda taabashada leh iyo wiishashka."
+   ],
+   [
+    "🔇",
+    "Cilladaha maanta",
+    "App-ka ka soo sheeg calaamad aamusan ama wiish istaagay."
+   ]
+  ],
+  "faq": [
+   [
+    "Liisku ma dhammaystiran yahay?",
+    "Maya. Kaliya goobaha ku calaamadsan OpenStreetMap ayaa soo muuqda; bar maqan macnaheedu maaha in adeeggu maqan yahay."
+   ],
+   [
+    "Warbixintu ma gaadhaa xarunta degmada?",
+    "Maya. Isticmaalayaasha app-ka ayaa arka; dayactirka, ogeysii cidda maamusha goobta."
+   ]
+  ]
+ },
+ "notice": "Xogtu waa laga yaabaa inay khaldan tahay ama duugowday. Marna app-ka ha ku tiirsanaan si aad waddo uga gudubto.",
+ "values": {
+  "yes": "haa",
+  "no": "maya",
+  "limited": "xaddidan",
+  "incorrect": "khaldan",
+  "walk": "calaamadda lugeynta",
+  "locate": "dhawaaq tilmaame",
+  "crossing": "meel laga gudbo",
+  "traffic_signals": "nalalka taraafikada",
+  "elevator": "wiish",
+  "platform": "sagxad tareen"
+ },
+ "filters": {
+  "sound": "🔊 Calaamad cod leh",
+  "tactile": "🦯 Sagxad taabasho leh",
+  "lift": "🛗 Wiishash"
+ }
+}

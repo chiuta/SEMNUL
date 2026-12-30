@@ -1,0 +1,60 @@
+{
+ "tagline": "derbasgehên hêsantir û asansor",
+ "singular": "Xal",
+ "fields": {
+  "traffic_signals:sound": "Sînyala dengî",
+  "tactile_paving": "Rêya hestyarî ya erdê",
+  "highway": "Cure",
+  "wheelchair": "Gihîştina bi kursiya bi teker",
+  "operator": "Operator"
+ },
+ "reports": {
+  "ok": "✅ Dixebite",
+  "broken": "🔇 Xerabe",
+  "blocked": "🚧 Asteng e"
+ },
+ "landing": {
+  "headline": "Sînyal deng derdixe? Asansor dixebite?",
+  "lead": "Çirayên trafîkê yên bi deng, rêyên hestyarî yên erdê û asansorên giştî li Romanyayê, wek ku di OpenStreetMap de hatine nîşankirin, û ragihandinên mirovan.",
+  "cards": [
+   [
+    "🦯",
+    "Gerîn",
+    "Parzûnên ji bo sînyalên dengî, rêyên hestyarî û asansoran."
+   ],
+   [
+    "🔇",
+    "Xerabiyên îro",
+    "Sînyaleke bêdeng an asansoreke rawestiyayî di sepanê de ragihîne."
+   ]
+  ],
+  "faq": [
+   [
+    "Lîste temam e?",
+    "Na. Tenê cihên ku di OpenStreetMap de hatine nîşankirin xuya dibin; nebûna xalekê nayê wê wateyê ku ew taybetmendî tune ye."
+   ],
+   [
+    "Ragihandin digihîje şaredariyê?",
+    "Na. Bikarhênerên sepanê wê dibînin; ji bo tamîrê, kesê ku cih birêve dibe agahdar bike."
+   ]
+  ]
+ },
+ "notice": "Dibe ku dane xelet an kevn bin. Ji bo derbasbûna kolanê qet xwe nespêre sepanê.",
+ "values": {
+  "yes": "erê",
+  "no": "na",
+  "limited": "sînordar",
+  "incorrect": "nerast",
+  "walk": "sînyala meşê",
+  "locate": "dengê dîtina cih",
+  "crossing": "derbasgeh",
+  "traffic_signals": "çirayên trafîkê",
+  "elevator": "asansor",
+  "platform": "platform"
+ },
+ "filters": {
+  "sound": "🔊 Sînyala dengî",
+  "tactile": "🦯 Rêya hestyarî",
+  "lift": "🛗 Asansor"
+ }
+}

@@ -1,0 +1,60 @@
+{
+ "tagline": "zeharkatze errazagoak eta igogailuak",
+ "singular": "Puntua",
+ "fields": {
+  "traffic_signals:sound": "Seinale akustikoa",
+  "tactile_paving": "Zoladura podotaktila",
+  "highway": "Mota",
+  "wheelchair": "Gurpil-aulkiarentzako sarbidea",
+  "operator": "Operadorea"
+ },
+ "reports": {
+  "ok": "✅ Badabil",
+  "broken": "🔇 Hautsita",
+  "blocked": "🚧 Oztopatuta"
+ },
+ "landing": {
+  "headline": "Soinurik egiten du semaforoak? Badabil igogailua?",
+  "lead": "Errumaniako semaforo akustikoak, zoladura podotaktilak eta igogailu publikoak, OpenStreetMap-en etiketatutakoak, gehi jendearen jakinarazpenak.",
+  "cards": [
+   [
+    "🦯",
+    "Mugitzeko",
+    "Seinale akustikoen, zoladura podotaktilaren eta igogailuen iragazkiak."
+   ],
+   [
+    "🔇",
+    "Gaurko matxurak",
+    "Jakinarazi aplikazioan isilik dagoen seinale bat edo geldirik dagoen igogailu bat."
+   ]
+  ],
+  "faq": [
+   [
+    "Zerrenda osoa da?",
+    "Ez. OpenStreetMap-en etiketatutako lekuak bakarrik agertzen dira; puntu bat falta izateak ez du esan nahi elementu hori ez dagoenik."
+   ],
+   [
+    "Jakinarazpen bat udaletxera iristen da?",
+    "Ez. Aplikazioaren erabiltzaileek ikusten dute; konponketetarako, jakinarazi lekua kudeatzen duenari."
+   ]
+  ]
+ },
+ "notice": "Datuak okerrak edo zaharrak izan daitezke. Ez fidatu inoiz aplikazioaz kale bat zeharkatzeko.",
+ "values": {
+  "yes": "bai",
+  "no": "ez",
+  "limited": "mugatua",
+  "incorrect": "okerra",
+  "walk": "oinezkoen seinalea",
+  "locate": "kokatze-tonua",
+  "crossing": "oinezkoen pasabidea",
+  "traffic_signals": "semaforoa",
+  "elevator": "igogailua",
+  "platform": "plataforma"
+ },
+ "filters": {
+  "sound": "🔊 Seinale akustikoa",
+  "tactile": "🦯 Zoladura podotaktila",
+  "lift": "🛗 Igogailuak"
+ }
+}

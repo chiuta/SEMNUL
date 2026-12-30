@@ -1,0 +1,60 @@
+{
+ "tagline": "ƙetarewa cikin sauƙi da lif",
+ "singular": "Wuri",
+ "fields": {
+  "traffic_signals:sound": "Siginar sauti",
+  "tactile_paving": "Shimfiɗar jagora ta taɓawa",
+  "highway": "Iri",
+  "wheelchair": "Shigar keken guragu",
+  "operator": "Mai gudanarwa"
+ },
+ "reports": {
+  "ok": "✅ Yana aiki",
+  "broken": "🔇 Ya lalace",
+  "blocked": "🚧 An toshe"
+ },
+ "landing": {
+  "headline": "Siginar tana yin ƙara? Lif yana aiki?",
+  "lead": "Fitilun hanya masu sauti, shimfiɗar jagora ta taɓawa da lif na jama'a a Romania, kamar yadda aka yi musu alama a OpenStreetMap, tare da rahotannin mutane.",
+  "cards": [
+   [
+    "🦯",
+    "Zirga-zirga",
+    "Matata na siginar sauti, shimfiɗar taɓawa da lif."
+   ],
+   [
+    "🔇",
+    "Matsalolin yau",
+    "Ba da rahoton siginar da ta yi shiru ko lif da ya tsaya a manhajar."
+   ]
+  ],
+  "faq": [
+   [
+    "Shin jerin ya cika?",
+    "A'a. Wuraren da aka yi wa alama a OpenStreetMap kawai ke bayyana; rashin wani wuri a taswira ba ya nufin babu wannan abin."
+   ],
+   [
+    "Rahoto yana kaiwa ofishin gari?",
+    "A'a. Masu amfani da manhajar ne ke gani; don gyara, sanar da mai kula da wurin."
+   ]
+  ]
+ },
+ "notice": "Bayanai na iya zama ba daidai ba ko tsofaffi. Kada ka taɓa dogaro da manhajar wajen ƙetare titi.",
+ "values": {
+  "yes": "eh",
+  "no": "a'a",
+  "limited": "mai iyaka",
+  "incorrect": "ba daidai ba",
+  "walk": "siginar tafiya",
+  "locate": "sautin nuna wuri",
+  "crossing": "wurin ƙetarewa",
+  "traffic_signals": "fitilun hanya",
+  "elevator": "lif",
+  "platform": "dandamali"
+ },
+ "filters": {
+  "sound": "🔊 Siginar sauti",
+  "tactile": "🦯 Shimfiɗar taɓawa",
+  "lift": "🛗 Lif"
+ }
+}

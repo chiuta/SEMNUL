@@ -1,0 +1,60 @@
+{
+ "tagline": "auðveldari gönguleiðir og lyftur",
+ "singular": "Punktur",
+ "fields": {
+  "traffic_signals:sound": "Hljóðmerki",
+  "tactile_paving": "Leiðarlínur",
+  "highway": "Tegund",
+  "wheelchair": "Hjólastólaaðgengi",
+  "operator": "Rekstraraðili"
+ },
+ "reports": {
+  "ok": "✅ Virkar",
+  "broken": "🔇 Bilað",
+  "blocked": "🚧 Lokað fyrir"
+ },
+ "landing": {
+  "headline": "Pípir ljósið? Er lyftan í gangi?",
+  "lead": "Hljóðmerki við umferðarljós, leiðarlínur og lyftur fyrir almenning í Rúmeníu, eins og þau eru merkt í OpenStreetMap, ásamt tilkynningum fólks.",
+  "cards": [
+   [
+    "🦯",
+    "Að komast um",
+    "Síur fyrir hljóðmerki, leiðarlínur og lyftur."
+   ],
+   [
+    "🔇",
+    "Bilanir dagsins",
+    "Tilkynntu þögult hljóðmerki eða stöðvaða lyftu í appinu."
+   ]
+  ],
+  "faq": [
+   [
+    "Er listinn tæmandi?",
+    "Nei. Aðeins staðir sem merktir eru í OpenStreetMap birtast; þótt punkt vanti þýðir það ekki að búnaðinn vanti."
+   ],
+   [
+    "Berst tilkynning til bæjaryfirvalda?",
+    "Nei. Notendur appsins sjá hana; vegna viðgerða skaltu láta rekstraraðila staðarins vita."
+   ]
+  ]
+ },
+ "notice": "Gögnin geta verið röng eða úrelt. Treystu aldrei á appið þegar þú ferð yfir götu.",
+ "values": {
+  "yes": "já",
+  "no": "nei",
+  "limited": "takmarkað",
+  "incorrect": "rangt",
+  "walk": "gönguljósamerki",
+  "locate": "staðsetningarhljóð",
+  "crossing": "gangbraut",
+  "traffic_signals": "umferðarljós",
+  "elevator": "lyfta",
+  "platform": "brautarpallur"
+ },
+ "filters": {
+  "sound": "🔊 Hljóðmerki",
+  "tactile": "🦯 Leiðarlínur",
+  "lift": "🛗 Lyftur"
+ }
+}

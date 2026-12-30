@@ -1,0 +1,60 @@
+{
+ "tagline": "izindawo zokuwela ezilula namalifti",
+ "singular": "Iphuzu",
+ "fields": {
+  "traffic_signals:sound": "Isignali ezwakalayo",
+  "tactile_paving": "Amathayili okuthinta",
+  "highway": "Uhlobo",
+  "wheelchair": "Ukufinyeleleka ngesihlalo sabakhubazekile",
+  "operator": "Umsebenzisi ophethe"
+ },
+ "reports": {
+  "ok": "✅ Iyasebenza",
+  "broken": "🔇 Kuphukile",
+  "blocked": "🚧 Kuvinjiwe"
+ },
+ "landing": {
+  "headline": "Ingabe isignali iyakhala? Ingabe ilifti iyasebenza?",
+  "lead": "Amasignali omgwaqo azwakalayo, amathayili okuthinta namalifti omphakathi eRomania, njengoba kumakiwe ku-OpenStreetMap, kanye nemibiko yabantu.",
+  "cards": [
+   [
+    "🦯",
+    "Ukuzulazula",
+    "Izihlungi zamasignali azwakalayo, amathayili okuthinta namalifti."
+   ],
+   [
+    "🔇",
+    "Okuphukile namuhla",
+    "Bika ku-app isignali ethulile noma ilifti elimile."
+   ]
+  ],
+  "faq": [
+   [
+    "Ingabe uhlu luphelele?",
+    "Cha. Kuvela kuphela izindawo ezimakwe ku-OpenStreetMap; iphuzu elingekho alisho ukuthi leyo nto ayikho."
+   ],
+   [
+    "Ingabe umbiko uyafika ehhovisi likamasipala?",
+    "Cha. Abasebenzisi be-app bayakubona; ukuze kulungiswe, azisa lowo ophethe indawo."
+   ]
+  ]
+ },
+ "notice": "Idatha kungenzeka ayilungile noma indala. Ungalokothi uthembele ku-app ukuze uwele umgwaqo.",
+ "values": {
+  "yes": "yebo",
+  "no": "cha",
+  "limited": "kulinganiselwe",
+  "incorrect": "akulungile",
+  "walk": "isignali yabahamba ngezinyawo",
+  "locate": "umsindo wokukhomba indawo",
+  "crossing": "indawo yokuwela",
+  "traffic_signals": "amarobhothi",
+  "elevator": "ilifti",
+  "platform": "ipulatifomu"
+ },
+ "filters": {
+  "sound": "🔊 Isignali ezwakalayo",
+  "tactile": "🦯 Amathayili okuthinta",
+  "lift": "🛗 Amalifti"
+ }
+}

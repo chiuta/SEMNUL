@@ -1,0 +1,60 @@
+{
+ "tagline": "lakši prelazi i liftovi",
+ "singular": "Tačka",
+ "fields": {
+  "traffic_signals:sound": "Zvučni signal",
+  "tactile_paving": "Taktilne staze",
+  "highway": "Vrsta",
+  "wheelchair": "Pristup za invalidska kolica",
+  "operator": "Operator"
+ },
+ "reports": {
+  "ok": "✅ Radi",
+  "broken": "🔇 Pokvareno",
+  "blocked": "🚧 Blokirano"
+ },
+ "landing": {
+  "headline": "Da li se signal čuje? Da li lift radi?",
+  "lead": "Zvučni semafori, taktilne staze i javni liftovi u Rumuniji, kako su označeni u OpenStreetMap, uz prijave građana.",
+  "cards": [
+   [
+    "🦯",
+    "Kretanje",
+    "Filteri za zvučne signale, taktilne staze i liftove."
+   ],
+   [
+    "🔇",
+    "Današnji kvarovi",
+    "Prijavite u aplikaciji nijemi signal ili lift koji ne radi."
+   ]
+  ],
+  "faq": [
+   [
+    "Da li je spisak potpun?",
+    "Ne. Prikazuju se samo mjesta označena u OpenStreetMap; ako tačka nedostaje, to ne znači da nedostaje i sama pogodnost."
+   ],
+   [
+    "Da li prijava stiže do gradske uprave?",
+    "Ne. Prijavu vide korisnici aplikacije; za popravke obavijestite onoga ko upravlja mjestom."
+   ]
+  ]
+ },
+ "notice": "Podaci mogu biti pogrešni ili zastarjeli. Nikada se ne oslanjajte na aplikaciju pri prelasku ulice.",
+ "values": {
+  "yes": "da",
+  "no": "ne",
+  "limited": "ograničeno",
+  "incorrect": "netačno",
+  "walk": "pješački signal",
+  "locate": "signal za lociranje",
+  "crossing": "prelaz",
+  "traffic_signals": "semafor",
+  "elevator": "lift",
+  "platform": "platforma"
+ },
+ "filters": {
+  "sound": "🔊 Zvučni signal",
+  "tactile": "🦯 Taktilne staze",
+  "lift": "🛗 Liftovi"
+ }
+}

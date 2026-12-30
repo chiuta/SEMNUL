@@ -1,0 +1,60 @@
+{
+ "tagline": "daha rahat keçidlər və liftlər",
+ "singular": "Nöqtə",
+ "fields": {
+  "traffic_signals:sound": "Səsli siqnal",
+  "tactile_paving": "Taktil döşəmə",
+  "highway": "Növ",
+  "wheelchair": "Əlil arabası ilə giriş",
+  "operator": "Operator"
+ },
+ "reports": {
+  "ok": "✅ İşləyir",
+  "broken": "🔇 Xarabdır",
+  "blocked": "🚧 Yol bağlanıb"
+ },
+ "landing": {
+  "headline": "Siqnal səs verirmi? Lift işləyirmi?",
+  "lead": "Rumıniyada OpenStreetMap-də qeyd edildiyi kimi səsli svetoforlar, taktil döşəmələr və ictimai liftlər, üstəgəl insanların bildirişləri.",
+  "cards": [
+   [
+    "🦯",
+    "Ətrafda hərəkət",
+    "Səsli siqnallar, taktil döşəmə və liftlər üçün filtrlər."
+   ],
+   [
+    "🔇",
+    "Bugünkü nasazlıqlar",
+    "Səsi kəsilmiş siqnalı və ya dayanmış lifti tətbiqdə bildirin."
+   ]
+  ],
+  "faq": [
+   [
+    "Siyahı tamdırmı?",
+    "Xeyr. Yalnız OpenStreetMap-də qeyd edilmiş yerlər görünür; nöqtənin olmaması həmin qurğunun olmadığı demək deyil."
+   ],
+   [
+    "Bildiriş bələdiyyəyə çatırmı?",
+    "Xeyr. Onu tətbiq istifadəçiləri görür; təmir üçün yerə cavabdeh olana xəbər verin."
+   ]
+  ]
+ },
+ "notice": "Məlumat səhv və ya köhnə ola bilər. Küçəni keçərkən heç vaxt tətbiqə güvənməyin.",
+ "values": {
+  "yes": "bəli",
+  "no": "xeyr",
+  "limited": "məhdud",
+  "incorrect": "yanlış",
+  "walk": "keçid siqnalı",
+  "locate": "yer bildirən səs siqnalı",
+  "crossing": "piyada keçidi",
+  "traffic_signals": "svetofor",
+  "elevator": "lift",
+  "platform": "platforma"
+ },
+ "filters": {
+  "sound": "🔊 Səsli siqnal",
+  "tactile": "🦯 Taktil döşəmə",
+  "lift": "🛗 Liftlər"
+ }
+}

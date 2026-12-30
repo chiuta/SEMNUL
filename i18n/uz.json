@@ -1,0 +1,60 @@
+{
+ "tagline": "qulayroq oʻtish joylari va liftlar",
+ "singular": "Nuqta",
+ "fields": {
+  "traffic_signals:sound": "Ovozli signal",
+  "tactile_paving": "Taktil yoʻlak",
+  "highway": "Turi",
+  "wheelchair": "Nogironlar aravachasida kirish",
+  "operator": "Operator"
+ },
+ "reports": {
+  "ok": "✅ Ishlayapti",
+  "broken": "🔇 Buzilgan",
+  "blocked": "🚧 Toʻsilgan"
+ },
+ "landing": {
+  "headline": "Signal ovoz beryaptimi? Lift ishlayaptimi?",
+  "lead": "Ruminiyadagi ovozli svetoforlar, taktil yoʻlaklar va ommaviy liftlar, OpenStreetMapʼda belgilangani boʻyicha, hamda odamlar xabarlari.",
+  "cards": [
+   [
+    "🦯",
+    "Harakatlanish",
+    "Ovozli signallar, taktil yoʻlaklar va liftlar uchun filtrlar."
+   ],
+   [
+    "🔇",
+    "Bugungi nosozliklar",
+    "Ovozsiz signal yoki toʻxtab qolgan lift haqida ilovada xabar bering."
+   ]
+  ],
+  "faq": [
+   [
+    "Roʻyxat toʻliqmi?",
+    "Yoʻq. Faqat OpenStreetMapʼda belgilangan joylar koʻrinadi; nuqtaning yoʻqligi bu qulaylik yoʻq degani emas."
+   ],
+   [
+    "Xabar hokimlikka yetib boradimi?",
+    "Yoʻq. Uni ilova foydalanuvchilari koʻradi; taʼmirlash uchun joyga masʼul tashkilotga xabar bering."
+   ]
+  ]
+ },
+ "notice": "Maʼlumotlar notoʻgʻri yoki eskirgan boʻlishi mumkin. Koʻchani kesib oʻtishda hech qachon ilovaga tayanmang.",
+ "values": {
+  "yes": "ha",
+  "no": "yoʻq",
+  "limited": "cheklangan",
+  "incorrect": "notoʻgʻri",
+  "walk": "piyodalar uchun signal",
+  "locate": "joyni bildiruvchi tovush",
+  "crossing": "oʻtish joyi",
+  "traffic_signals": "svetofor",
+  "elevator": "lift",
+  "platform": "platforma"
+ },
+ "filters": {
+  "sound": "🔊 Ovozli signal",
+  "tactile": "🦯 Taktil yoʻlak",
+  "lift": "🛗 Liftlar"
+ }
+}

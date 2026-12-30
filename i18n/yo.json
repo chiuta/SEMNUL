@@ -1,0 +1,60 @@
+{
+ "tagline": "ìsọdá títì tó rọrùn àti ẹ̀rọ àgbégòkè",
+ "singular": "Ojú-ibi",
+ "fields": {
+  "traffic_signals:sound": "Àmì tó ń dún",
+  "tactile_paving": "Ilẹ̀ atọ́nà tí a lè fọwọ́bà",
+  "highway": "Irú",
+  "wheelchair": "Ìwọlé fún kẹ̀kẹ́ arọ",
+  "operator": "Olùṣàkóso"
+ },
+ "reports": {
+  "ok": "✅ Ó ń ṣiṣẹ́",
+  "broken": "🔇 Ó bàjẹ́",
+  "blocked": "🚧 A dí i"
+ },
+ "landing": {
+  "headline": "Ṣé àmì náà ń dún? Ṣé ẹ̀rọ àgbégòkè náà ń ṣiṣẹ́?",
+  "lead": "Àwọn iná ìdarí ọkọ̀ tó ń dún, ilẹ̀ atọ́nà tí a lè fọwọ́bà àti ẹ̀rọ àgbégòkè gbangba ní Romania, gẹ́gẹ́ bí a ṣe sàmì sí wọn nínú OpenStreetMap, pẹ̀lú ìjábọ̀ àwọn ènìyàn.",
+  "cards": [
+   [
+    "🦯",
+    "Lílọ káàkiri",
+    "Àwọn asẹ́ fún àmì tó ń dún, ilẹ̀ atọ́nà àti ẹ̀rọ àgbégòkè."
+   ],
+   [
+    "🔇",
+    "Àwọn àbùkù òní",
+    "Jábọ̀ àmì tí kò dún tàbí ẹ̀rọ àgbégòkè tó dúró nínú áàpù."
+   ]
+  ],
+  "faq": [
+   [
+    "Ṣé àkójọ náà pé?",
+    "Rárá. Àwọn ibi tí a sàmì sí nínú OpenStreetMap nìkan ló máa hàn; bí ojú-ibi kan kò bá sí, kò túmọ̀ sí pé ohun èlò náà kò sí."
+   ],
+   [
+    "Ṣé ìjábọ̀ máa ń dé gbọ̀ngàn ìlú?",
+    "Rárá. Àwọn olùmúlò áàpù ló ń rí i; fún àtúnṣe, sọ fún ẹni tó ń ṣàkóso ibẹ̀."
+   ]
+  ]
+ },
+ "notice": "Dátà lè jẹ́ àṣìṣe tàbí kí ó ti pẹ́. Má ṣe gbẹ́kẹ̀lé áàpù náà láti sọdá títì láé.",
+ "values": {
+  "yes": "bẹ́ẹ̀ni",
+  "no": "rárá",
+  "limited": "ó ní ààlà",
+  "incorrect": "kò tọ́",
+  "walk": "àmì ìrìn",
+  "locate": "ìró atọ́kasí ibi",
+  "crossing": "ibi ìsọdá",
+  "traffic_signals": "iná ìdarí ọkọ̀",
+  "elevator": "ẹ̀rọ àgbégòkè",
+  "platform": "pèpéle"
+ },
+ "filters": {
+  "sound": "🔊 Àmì tó ń dún",
+  "tactile": "🦯 Ilẹ̀ atọ́nà",
+  "lift": "🛗 Ẹ̀rọ àgbégòkè"
+ }
+}

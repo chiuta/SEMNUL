@@ -1,0 +1,60 @@
+{
+ "tagline": "croesfannau haws a lifftiau",
+ "singular": "Pwynt",
+ "fields": {
+  "traffic_signals:sound": "Signal clywadwy",
+  "tactile_paving": "Palmant botymog",
+  "highway": "Math",
+  "wheelchair": "Mynediad i gadair olwyn",
+  "operator": "Gweithredwr"
+ },
+ "reports": {
+  "ok": "✅ Yn gweithio",
+  "broken": "🔇 Wedi torri",
+  "blocked": "🚧 Wedi'i rwystro"
+ },
+ "landing": {
+  "headline": "Ydy'r signal yn bîpian? Ydy'r lifft yn gweithio?",
+  "lead": "Signalau traffig clywadwy, palmant botymog a lifftiau cyhoeddus yn Rwmania, fel y'u tagiwyd yn OpenStreetMap, ynghyd ag adroddiadau pobl.",
+  "cards": [
+   [
+    "🦯",
+    "Symud o gwmpas",
+    "Hidlyddion ar gyfer signalau clywadwy, palmant botymog a lifftiau."
+   ],
+   [
+    "🔇",
+    "Diffygion heddiw",
+    "Rhowch wybod yn yr ap am signal tawel neu lifft wedi stopio."
+   ]
+  ],
+  "faq": [
+   [
+    "Ydy'r rhestr yn gyflawn?",
+    "Nac ydy. Dim ond lleoedd a dagiwyd yn OpenStreetMap sy'n ymddangos; nid yw pwynt coll yn golygu bod y nodwedd ar goll."
+   ],
+   [
+    "Ydy adroddiad yn cyrraedd neuadd y dref?",
+    "Nac ydy. Defnyddwyr yr ap sy'n ei weld; ar gyfer atgyweiriadau, rhowch wybod i bwy bynnag sy'n rhedeg y lle."
+   ]
+  ]
+ },
+ "notice": "Gall y data fod yn anghywir neu'n hen. Peidiwch byth â dibynnu ar yr ap i groesi stryd.",
+ "values": {
+  "yes": "ie",
+  "no": "na",
+  "limited": "cyfyngedig",
+  "incorrect": "anghywir",
+  "walk": "signal cerdded",
+  "locate": "tôn leoli",
+  "crossing": "croesfan",
+  "traffic_signals": "goleuadau traffig",
+  "elevator": "lifft",
+  "platform": "platfform"
+ },
+ "filters": {
+  "sound": "🔊 Signal clywadwy",
+  "tactile": "🦯 Palmant botymog",
+  "lift": "🛗 Lifftiau"
+ }
+}

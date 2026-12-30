@@ -1,0 +1,60 @@
+{
+ "tagline": "cruzamentos e ascensores máis doados",
+ "singular": "Punto",
+ "fields": {
+  "traffic_signals:sound": "Sinal acústico",
+  "tactile_paving": "Pavimento podotáctil",
+  "highway": "Tipo",
+  "wheelchair": "Acceso en cadeira de rodas",
+  "operator": "Operador"
+ },
+ "reports": {
+  "ok": "✅ Funciona",
+  "broken": "🔇 Avariado",
+  "blocked": "🚧 Bloqueado"
+ },
+ "landing": {
+  "headline": "Pita o semáforo? Funciona o ascensor?",
+  "lead": "Semáforos acústicos, pavimento podotáctil e ascensores públicos de Romanía, segundo están etiquetados en OpenStreetMap, máis os avisos da xente.",
+  "cards": [
+   [
+    "🦯",
+    "Desprazarse",
+    "Filtros para sinais acústicos, pavimento podotáctil e ascensores."
+   ],
+   [
+    "🔇",
+    "Avarías de hoxe",
+    "Comunica na aplicación un semáforo sen son ou un ascensor parado."
+   ]
+  ],
+  "faq": [
+   [
+    "Está completa a lista?",
+    "Non. Só aparecen os lugares etiquetados en OpenStreetMap; que falte un punto non significa que falte o elemento."
+   ],
+   [
+    "Chega o aviso ao concello?",
+    "Non. Venno as persoas que usan a aplicación; para as reparacións, avisa a quen xestiona o lugar."
+   ]
+  ]
+ },
+ "notice": "Os datos poden ser erróneos ou antigos. Nunca confíes na aplicación para cruzar unha rúa.",
+ "values": {
+  "yes": "si",
+  "no": "non",
+  "limited": "limitado",
+  "incorrect": "incorrecto",
+  "walk": "sinal de paso para peóns",
+  "locate": "son de localización",
+  "crossing": "cruzamento",
+  "traffic_signals": "semáforo",
+  "elevator": "ascensor",
+  "platform": "plataforma"
+ },
+ "filters": {
+  "sound": "🔊 Sinal acústico",
+  "tactile": "🦯 Pavimento podotáctil",
+  "lift": "🛗 Ascensores"
+ }
+}
