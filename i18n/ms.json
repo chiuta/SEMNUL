@@ -1,0 +1,60 @@
+{
+ "tagline": "lintasan dan lif yang mudah diakses",
+ "singular": "Titik",
+ "fields": {
+  "traffic_signals:sound": "Isyarat bunyi",
+  "tactile_paving": "Jubin taktil",
+  "highway": "Jenis",
+  "wheelchair": "Akses kerusi roda",
+  "operator": "Pengendali"
+ },
+ "reports": {
+  "ok": "✅ Berfungsi",
+  "broken": "🔇 Rosak",
+  "blocked": "🚧 Terhalang"
+ },
+ "landing": {
+  "headline": "Adakah lampu isyarat berbunyi? Adakah lif berfungsi?",
+  "lead": "Lampu isyarat berbunyi, jubin taktil dan lif awam di Romania, seperti ditandakan di OpenStreetMap, dengan laporan orang ramai.",
+  "cards": [
+   [
+    "🦯",
+    "Bergerak",
+    "Penapis isyarat bunyi, jubin taktil dan lif."
+   ],
+   [
+    "🔇",
+    "Kerosakan hari ini",
+    "Laporkan dalam aplikasi isyarat yang senyap atau lif yang terhenti."
+   ]
+  ],
+  "faq": [
+   [
+    "Adakah senarai ini lengkap?",
+    "Tidak. Hanya yang ditandakan di OpenStreetMap dipaparkan; tiada titik tidak bermakna tiada kemudahan."
+   ],
+   [
+    "Adakah laporan sampai ke majlis bandaran?",
+    "Tidak. Pengguna aplikasi melihatnya; untuk pembaikan, maklumkan pengurus tempat itu."
+   ]
+  ]
+ },
+ "notice": "Data mungkin salah atau lama. Jangan sekali-kali bergantung pada aplikasi untuk melintas.",
+ "values": {
+  "yes": "ya",
+  "no": "tidak",
+  "limited": "terhad",
+  "incorrect": "tidak betul",
+  "walk": "isyarat pejalan kaki",
+  "locate": "bunyi penunjuk arah",
+  "crossing": "lintasan",
+  "traffic_signals": "lampu isyarat",
+  "elevator": "lif",
+  "platform": "platform"
+ },
+ "filters": {
+  "sound": "🔊 Isyarat bunyi",
+  "tactile": "🦯 Jubin taktil",
+  "lift": "🛗 Lif"
+ }
+}
