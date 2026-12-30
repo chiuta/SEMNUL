@@ -1,0 +1,60 @@
+{
+ "tagline": "passos i ascensors accessibles",
+ "singular": "Punt",
+ "fields": {
+  "traffic_signals:sound": "Senyal acústic",
+  "tactile_paving": "Paviment tàctil",
+  "highway": "Tipus",
+  "wheelchair": "Accés amb cadira de rodes",
+  "operator": "Operador"
+ },
+ "reports": {
+  "ok": "✅ Funciona",
+  "broken": "🔇 No funciona",
+  "blocked": "🚧 Bloquejat"
+ },
+ "landing": {
+  "headline": "El semàfor sona? L'ascensor va?",
+  "lead": "Semàfors acústics, paviment tàctil i ascensors públics de Romania, tal com estan marcats a OpenStreetMap, amb avisos de la gent.",
+  "cards": [
+   [
+    "🦯",
+    "Desplaçament",
+    "Filtres per a senyals acústics, paviment tàctil i ascensors."
+   ],
+   [
+    "🔇",
+    "Avaries d'avui",
+    "Informeu a l'aplicació d'un semàfor mut o un ascensor aturat."
+   ]
+  ],
+  "faq": [
+   [
+    "La llista és completa?",
+    "No. Només es mostra el que està marcat a OpenStreetMap; que no hi hagi cap punt no vol dir que no hi hagi l'element."
+   ],
+   [
+    "L'avís arriba a l'ajuntament?",
+    "No. El veuen els usuaris; per a una reparació, aviseu el responsable del lloc."
+   ]
+  ]
+ },
+ "notice": "Les dades poden ser errònies o antigues. No confieu mai en l'aplicació per travessar.",
+ "values": {
+  "yes": "sí",
+  "no": "no",
+  "limited": "limitat",
+  "incorrect": "no és correcte",
+  "walk": "senyal de vianants",
+  "locate": "so d'orientació",
+  "crossing": "pas",
+  "traffic_signals": "semàfor",
+  "elevator": "ascensor",
+  "platform": "andana"
+ },
+ "filters": {
+  "sound": "🔊 Senyal acústic",
+  "tactile": "🦯 Paviment tàctil",
+  "lift": "🛗 Ascensors"
+ }
+}
