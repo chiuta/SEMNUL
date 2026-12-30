@@ -1,0 +1,60 @@
+{
+ "tagline": "lối qua đường dễ đi và thang máy",
+ "singular": "Điểm",
+ "fields": {
+  "traffic_signals:sound": "Tín hiệu âm thanh",
+  "tactile_paving": "Gạch dẫn đường",
+  "highway": "Loại",
+  "wheelchair": "Lối cho xe lăn",
+  "operator": "Đơn vị vận hành"
+ },
+ "reports": {
+  "ok": "✅ Đang hoạt động",
+  "broken": "🔇 Hỏng",
+  "blocked": "🚧 Bị chắn"
+ },
+ "landing": {
+  "headline": "Đèn có kêu bíp? Thang máy có chạy?",
+  "lead": "Đèn giao thông có âm thanh, gạch dẫn đường và thang máy công cộng ở Romania, theo gắn thẻ trên OpenStreetMap, kèm báo cáo của người dân.",
+  "cards": [
+   [
+    "🦯",
+    "Đi lại",
+    "Bộ lọc tín hiệu âm thanh, gạch dẫn đường và thang máy."
+   ],
+   [
+    "🔇",
+    "Sự cố hôm nay",
+    "Báo trong ứng dụng đèn không kêu hoặc thang máy ngừng."
+   ]
+  ],
+  "faq": [
+   [
+    "Danh sách có đầy đủ không?",
+    "Không. Chỉ hiện nơi được gắn thẻ trên OpenStreetMap; thiếu điểm không có nghĩa là thiếu tiện ích."
+   ],
+   [
+    "Báo cáo có đến tòa thị chính không?",
+    "Không. Người dùng ứng dụng thấy; muốn sửa, hãy báo đơn vị quản lý."
+   ]
+  ]
+ },
+ "notice": "Dữ liệu có thể sai hoặc cũ. Đừng bao giờ dựa vào ứng dụng để qua đường.",
+ "values": {
+  "yes": "có",
+  "no": "không",
+  "limited": "hạn chế",
+  "incorrect": "không đúng",
+  "walk": "tín hiệu đi bộ",
+  "locate": "âm định vị",
+  "crossing": "lối qua đường",
+  "traffic_signals": "đèn giao thông",
+  "elevator": "thang máy",
+  "platform": "sân ga"
+ },
+ "filters": {
+  "sound": "🔊 Tín hiệu âm thanh",
+  "tactile": "🦯 Gạch dẫn đường",
+  "lift": "🛗 Thang máy"
+ }
+}
