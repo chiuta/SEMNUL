@@ -7,7 +7,7 @@
   "color": "#4a148c",
   "data": "https://chiuta.ro/vatra-date/semnul/",
   "tag": "vatra-semnul",
-  "version": "0.13.0",
+  "version": "0.14.0",
   "notice": "Datele pot fi greșite sau vechi. Nu traversa bazându-te pe aplicație.",
   "fields": {
     "traffic_signals:sound": "Semnal acustic",

@@ -1,0 +1,60 @@
+{
+ "tagline": "vivuko rahisi na lifti",
+ "singular": "Sehemu",
+ "fields": {
+  "traffic_signals:sound": "Ishara ya sauti",
+  "tactile_paving": "Vigae vya kuongoza kwa mguso",
+  "highway": "Aina",
+  "wheelchair": "Ufikiaji wa kiti cha magurudumu",
+  "operator": "Mwendeshaji"
+ },
+ "reports": {
+  "ok": "✅ Inafanya kazi",
+  "broken": "🔇 Imeharibika",
+  "blocked": "🚧 Imezibwa"
+ },
+ "landing": {
+  "headline": "Ishara inalia? Lifti inafanya kazi?",
+  "lead": "Taa za barabarani zenye sauti, vigae vya kuongoza na lifti za umma nchini Romania, kama zilivyowekwa katika OpenStreetMap, pamoja na ripoti za watu.",
+  "cards": [
+   [
+    "🦯",
+    "Kuzunguka mjini",
+    "Vichujio vya ishara za sauti, vigae vya kuongoza na lifti."
+   ],
+   [
+    "🔇",
+    "Hitilafu za leo",
+    "Ripoti katika programu ishara isiyolia au lifti iliyosimama."
+   ]
+  ],
+  "faq": [
+   [
+    "Je, orodha ni kamili?",
+    "Hapana. Yanaonekana tu mahali yaliyowekwa katika OpenStreetMap; kukosekana kwa alama hakumaanishi huduma haipo."
+   ],
+   [
+    "Je, ripoti inafika manispaa?",
+    "Hapana. Watumiaji wa programu wanaiona; kwa matengenezo, mjulishe msimamizi wa mahali."
+   ]
+  ]
+ },
+ "notice": "Data inaweza kuwa na makosa au ya zamani. Kamwe usitegemee programu kuvuka barabara.",
+ "values": {
+  "yes": "ndiyo",
+  "no": "hapana",
+  "limited": "kwa kiasi",
+  "incorrect": "si sahihi",
+  "walk": "ishara ya kutembea",
+  "locate": "sauti ya kutambulisha mahali",
+  "crossing": "kivuko",
+  "traffic_signals": "taa za barabarani",
+  "elevator": "lifti",
+  "platform": "jukwaa la kupandia"
+ },
+ "filters": {
+  "sound": "🔊 Ishara ya sauti",
+  "tactile": "🦯 Vigae vya kuongoza",
+  "lift": "🛗 Lifti"
+ }
+}
