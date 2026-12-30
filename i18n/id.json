@@ -1,0 +1,60 @@
+{
+ "tagline": "penyeberangan lebih mudah dan lift",
+ "singular": "Titik",
+ "fields": {
+  "traffic_signals:sound": "Sinyal suara",
+  "tactile_paving": "Ubin pemandu",
+  "highway": "Jenis",
+  "wheelchair": "Akses kursi roda",
+  "operator": "Operator"
+ },
+ "reports": {
+  "ok": "✅ Berfungsi",
+  "broken": "🔇 Rusak",
+  "blocked": "🚧 Terhalang"
+ },
+ "landing": {
+  "headline": "Apakah sinyalnya berbunyi? Apakah liftnya jalan?",
+  "lead": "Lampu lalu lintas bersuara, ubin pemandu, dan lift publik di Rumania, sebagaimana ditandai di OpenStreetMap, plus laporan warga.",
+  "cards": [
+   [
+    "🦯",
+    "Bepergian",
+    "Filter sinyal suara, ubin pemandu, dan lift."
+   ],
+   [
+    "🔇",
+    "Gangguan hari ini",
+    "Laporkan sinyal mati atau lift berhenti di aplikasi."
+   ]
+  ],
+  "faq": [
+   [
+    "Apakah daftarnya lengkap?",
+    "Tidak. Hanya tempat yang ditandai di OpenStreetMap yang muncul; titik yang tidak ada bukan berarti fasilitasnya tidak ada."
+   ],
+   [
+    "Apakah laporan sampai ke pemerintah kota?",
+    "Tidak. Pengguna aplikasi yang melihatnya; untuk perbaikan, beri tahu pengelola tempat."
+   ]
+  ]
+ },
+ "notice": "Data bisa salah atau usang. Jangan pernah mengandalkan aplikasi untuk menyeberang jalan.",
+ "values": {
+  "yes": "ya",
+  "no": "tidak",
+  "limited": "terbatas",
+  "incorrect": "tidak benar",
+  "walk": "sinyal jalan",
+  "locate": "nada penunjuk lokasi",
+  "crossing": "penyeberangan",
+  "traffic_signals": "lampu lalu lintas",
+  "elevator": "lift",
+  "platform": "peron"
+ },
+ "filters": {
+  "sound": "🔊 Sinyal suara",
+  "tactile": "🦯 Ubin pemandu",
+  "lift": "🛗 Lift"
+ }
+}
