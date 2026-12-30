@@ -1,0 +1,60 @@
+{
+ "tagline": "helpommat suojatiet ja hissit",
+ "singular": "Piste",
+ "fields": {
+  "traffic_signals:sound": "Äänimerkki",
+  "tactile_paving": "Opaslaatat",
+  "highway": "Tyyppi",
+  "wheelchair": "Esteetön pyörätuolilla",
+  "operator": "Ylläpitäjä"
+ },
+ "reports": {
+  "ok": "✅ Toimii",
+  "broken": "🔇 Rikki",
+  "blocked": "🚧 Tukittu"
+ },
+ "landing": {
+  "headline": "Piippaako valo? Toimiiko hissi?",
+  "lead": "Romanian äänimerkilliset liikennevalot, opaslaatat ja julkiset hissit OpenStreetMapin mukaan sekä ihmisten ilmoitukset.",
+  "cards": [
+   [
+    "🦯",
+    "Liikkuminen",
+    "Suodattimet äänimerkeille, opaslaatoille ja hisseille."
+   ],
+   [
+    "🔇",
+    "Tämän päivän viat",
+    "Ilmoita sovelluksessa mykästä äänimerkistä tai pysähtyneestä hissistä."
+   ]
+  ],
+  "faq": [
+   [
+    "Onko luettelo täydellinen?",
+    "Ei. Vain OpenStreetMapiin merkityt paikat näkyvät; puuttuva piste ei tarkoita, että ominaisuus puuttuu."
+   ],
+   [
+    "Meneekö ilmoitus kunnalle?",
+    "Ei. Sovelluksen käyttäjät näkevät sen; korjauksista ilmoita ylläpitäjälle."
+   ]
+  ]
+ },
+ "notice": "Tiedot voivat olla vääriä tai vanhoja. Älä koskaan luota sovellukseen kadun ylittämisessä.",
+ "values": {
+  "yes": "kyllä",
+  "no": "ei",
+  "limited": "rajoitettu",
+  "incorrect": "virheellinen",
+  "walk": "kävelyvalon merkki",
+  "locate": "paikannusääni",
+  "crossing": "ylityspaikka",
+  "traffic_signals": "liikennevalot",
+  "elevator": "hissi",
+  "platform": "laituri"
+ },
+ "filters": {
+  "sound": "🔊 Äänimerkki",
+  "tactile": "🦯 Opaslaatat",
+  "lift": "🛗 Hissit"
+ }
+}

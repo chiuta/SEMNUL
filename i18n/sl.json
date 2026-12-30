@@ -1,0 +1,60 @@
+{
+ "tagline": "lažji prehodi in dvigala",
+ "singular": "Točka",
+ "fields": {
+  "traffic_signals:sound": "Zvočni signal",
+  "tactile_paving": "Talne oznake za slepe",
+  "highway": "Vrsta",
+  "wheelchair": "Dostop z vozičkom",
+  "operator": "Upravljavec"
+ },
+ "reports": {
+  "ok": "✅ Deluje",
+  "broken": "🔇 Pokvarjeno",
+  "blocked": "🚧 Zaprta pot"
+ },
+ "landing": {
+  "headline": "Semafor piska? Dvigalo deluje?",
+  "lead": "Zvočni semaforji, talne oznake in javna dvigala v Romuniji po OpenStreetMap in sporočila ljudi.",
+  "cards": [
+   [
+    "🦯",
+    "Gibanje po mestu",
+    "Filtri za zvočne signale, talne oznake in dvigala."
+   ],
+   [
+    "🔇",
+    "Današnje okvare",
+    "V aplikaciji sporočite tih signal ali stoječe dvigalo."
+   ]
+  ],
+  "faq": [
+   [
+    "Je seznam popoln?",
+    "Ne. Prikazani so le kraji iz OpenStreetMap; manjkajoča točka ne pomeni, da možnosti ni."
+   ],
+   [
+    "Ali sporočilo doseže občino?",
+    "Ne. Vidijo jo uporabniki aplikacije; za popravila obvestite upravljavca."
+   ]
+  ]
+ },
+ "notice": "Podatki so lahko napačni ali stari. Pri prečkanju ceste se nikoli ne zanašajte na aplikacijo.",
+ "values": {
+  "yes": "da",
+  "no": "ne",
+  "limited": "omejeno",
+  "incorrect": "nepravilno",
+  "walk": "signal za hojo",
+  "locate": "orientacijski ton",
+  "crossing": "prehod",
+  "traffic_signals": "semafor",
+  "elevator": "dvigalo",
+  "platform": "peron"
+ },
+ "filters": {
+  "sound": "🔊 Zvočni signal",
+  "tactile": "🦯 Talne oznake",
+  "lift": "🛗 Dvigala"
+ }
+}

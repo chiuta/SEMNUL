@@ -1,0 +1,60 @@
+{
+ "tagline": "lättare övergångar och hissar",
+ "singular": "Punkt",
+ "fields": {
+  "traffic_signals:sound": "Ljudsignal",
+  "tactile_paving": "Ledstråk",
+  "highway": "Typ",
+  "wheelchair": "Rullstolsanpassat",
+  "operator": "Operatör"
+ },
+ "reports": {
+  "ok": "✅ Fungerar",
+  "broken": "🔇 Trasig",
+  "blocked": "🚧 Blockerad"
+ },
+ "landing": {
+  "headline": "Piper signalen? Går hissen?",
+  "lead": "Ljudsignaler vid trafikljus, ledstråk och offentliga hissar i Rumänien från OpenStreetMap, plus folks rapporter.",
+  "cards": [
+   [
+    "🦯",
+    "Att ta sig fram",
+    "Filter för ljudsignaler, ledstråk och hissar."
+   ],
+   [
+    "🔇",
+    "Dagens fel",
+    "Rapportera en tyst signal eller stillastående hiss i appen."
+   ]
+  ],
+  "faq": [
+   [
+    "Är listan komplett?",
+    "Nej. Bara platser i OpenStreetMap visas; en saknad punkt betyder inte att funktionen saknas."
+   ],
+   [
+    "Når en rapport kommunen?",
+    "Nej. Appens användare ser den; kontakta ansvarig för reparation."
+   ]
+  ]
+ },
+ "notice": "Data kan vara felaktiga eller gamla. Lita aldrig på appen för att gå över en gata.",
+ "values": {
+  "yes": "ja",
+  "no": "nej",
+  "limited": "begränsat",
+  "incorrect": "felaktig",
+  "walk": "gångsignal",
+  "locate": "lokaliseringston",
+  "crossing": "övergångsställe",
+  "traffic_signals": "trafikljus",
+  "elevator": "hiss",
+  "platform": "perrong"
+ },
+ "filters": {
+  "sound": "🔊 Ljudsignal",
+  "tactile": "🦯 Ledstråk",
+  "lift": "🛗 Hissar"
+ }
+}

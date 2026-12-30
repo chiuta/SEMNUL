@@ -1,0 +1,60 @@
+{
+ "tagline": "lettere overgange og elevatorer",
+ "singular": "Punkt",
+ "fields": {
+  "traffic_signals:sound": "Lydsignal",
+  "tactile_paving": "Ledelinjer",
+  "highway": "Type",
+  "wheelchair": "Kørestolsadgang",
+  "operator": "Operatør"
+ },
+ "reports": {
+  "ok": "✅ Virker",
+  "broken": "🔇 Defekt",
+  "blocked": "🚧 Blokeret"
+ },
+ "landing": {
+  "headline": "Bipper signalet? Kører elevatoren?",
+  "lead": "Lydsignaler i lyskryds, ledelinjer og offentlige elevatorer i Rumænien, som registreret i OpenStreetMap, plus folks indberetninger.",
+  "cards": [
+   [
+    "🦯",
+    "At komme rundt",
+    "Filtre for lydsignaler, ledelinjer og elevatorer."
+   ],
+   [
+    "🔇",
+    "Dagens fejl",
+    "Indberet et tavst signal eller en standset elevator i appen."
+   ]
+  ],
+  "faq": [
+   [
+    "Er listen komplet?",
+    "Nej. Kun steder registreret i OpenStreetMap vises; et manglende punkt betyder ikke, at funktionen mangler."
+   ],
+   [
+    "Når en indberetning frem til kommunen?",
+    "Nej. Appens brugere ser den; kontakt den ansvarlige for reparationer."
+   ]
+  ]
+ },
+ "notice": "Data kan være forkerte eller gamle. Stol aldrig på appen, når du krydser en gade.",
+ "values": {
+  "yes": "ja",
+  "no": "nej",
+  "limited": "begrænset",
+  "incorrect": "forkert",
+  "walk": "gå-signal",
+  "locate": "lokaliseringslyd",
+  "crossing": "overgang",
+  "traffic_signals": "lyskryds",
+  "elevator": "elevator",
+  "platform": "perron"
+ },
+ "filters": {
+  "sound": "🔊 Lydsignal",
+  "tactile": "🦯 Ledelinjer",
+  "lift": "🛗 Elevatorer"
+ }
+}

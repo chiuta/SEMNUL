@@ -1,0 +1,60 @@
+{
+ "tagline": "lihtsamad ülekäigud ja liftid",
+ "singular": "Punkt",
+ "fields": {
+  "traffic_signals:sound": "Helisignaal",
+  "tactile_paving": "Reljeefsed juhtteed",
+  "highway": "Tüüp",
+  "wheelchair": "Ratastooliga ligipääs",
+  "operator": "Haldaja"
+ },
+ "reports": {
+  "ok": "✅ Töötab",
+  "broken": "🔇 Rikkis",
+  "blocked": "🚧 Tõkestatud"
+ },
+ "landing": {
+  "headline": "Kas foor piiksub? Kas lift töötab?",
+  "lead": "Rumeenia helisignaaliga foorid, juhtteed ja avalikud liftid OpenStreetMapi järgi ning inimeste teated.",
+  "cards": [
+   [
+    "🦯",
+    "Liikumine",
+    "Filtrid helisignaalide, juhtteede ja liftide jaoks."
+   ],
+   [
+    "🔇",
+    "Tänased rikked",
+    "Teata rakenduses vaikivast signaalist või seisvast liftist."
+   ]
+  ],
+  "faq": [
+   [
+    "Kas loend on täielik?",
+    "Ei. Näha on ainult OpenStreetMapis märgitud kohad; puuduv punkt ei tähenda, et võimalust pole."
+   ],
+   [
+    "Kas teade jõuab vallavalitsusse?",
+    "Ei. Seda näevad rakenduse kasutajad; remondiks teavita haldajat."
+   ]
+  ]
+ },
+ "notice": "Andmed võivad olla valed või vanad. Ära usalda rakendust tänava ületamisel.",
+ "values": {
+  "yes": "jah",
+  "no": "ei",
+  "limited": "piiratud",
+  "incorrect": "vale",
+  "walk": "rohelise signaal",
+  "locate": "suunav heli",
+  "crossing": "ülekäik",
+  "traffic_signals": "valgusfoor",
+  "elevator": "lift",
+  "platform": "perroon"
+ },
+ "filters": {
+  "sound": "🔊 Helisignaal",
+  "tactile": "🦯 Juhtteed",
+  "lift": "🛗 Liftid"
+ }
+}

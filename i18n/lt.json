@@ -1,0 +1,60 @@
+{
+ "tagline": "patogesnės perėjos ir liftai",
+ "singular": "Taškas",
+ "fields": {
+  "traffic_signals:sound": "Garso signalas",
+  "tactile_paving": "Liečiamosios juostos",
+  "highway": "Tipas",
+  "wheelchair": "Pritaikyta neįgaliųjų vežimėliui",
+  "operator": "Operatorius"
+ },
+ "reports": {
+  "ok": "✅ Veikia",
+  "broken": "🔇 Sugedęs",
+  "blocked": "🚧 Užtverta"
+ },
+ "landing": {
+  "headline": "Ar signalas pypsi? Ar liftas veikia?",
+  "lead": "Garsiniai šviesoforai, liečiamosios juostos ir vieši liftai Rumunijoje pagal OpenStreetMap ir žmonių pranešimai.",
+  "cards": [
+   [
+    "🦯",
+    "Judėjimas",
+    "Garso signalų, liečiamųjų juostų ir liftų filtrai."
+   ],
+   [
+    "🔇",
+    "Šios dienos gedimai",
+    "Programėlėje praneškite apie tylų signalą ar stovintį liftą."
+   ]
+  ],
+  "faq": [
+   [
+    "Ar sąrašas pilnas?",
+    "Ne. Rodomos tik OpenStreetMap pažymėtos vietos; trūkstamas taškas nereiškia, kad priemonės nėra."
+   ],
+   [
+    "Ar pranešimas pasiekia savivaldybę?",
+    "Ne. Tai mato programėlės naudotojai; dėl remonto kreipkitės į prižiūrėtoją."
+   ]
+  ]
+ },
+ "notice": "Duomenys gali būti klaidingi ar seni. Eidami per gatvę niekada nepasikliaukite programėle.",
+ "values": {
+  "yes": "taip",
+  "no": "ne",
+  "limited": "ribota",
+  "incorrect": "neteisingai",
+  "walk": "žalio signalo garsas",
+  "locate": "orientavimosi signalas",
+  "crossing": "perėja",
+  "traffic_signals": "šviesoforas",
+  "elevator": "liftas",
+  "platform": "peronas"
+ },
+ "filters": {
+  "sound": "🔊 Garso signalas",
+  "tactile": "🦯 Liečiamosios juostos",
+  "lift": "🛗 Liftai"
+ }
+}

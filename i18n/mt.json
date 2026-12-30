@@ -1,0 +1,60 @@
+{
+ "tagline": "qsim u lifts aktar faċli",
+ "singular": "Punt",
+ "fields": {
+  "traffic_signals:sound": "Sinjal tal-ħoss",
+  "tactile_paving": "Art tattili",
+  "highway": "Tip",
+  "wheelchair": "Aċċess bis-siġġu tar-roti",
+  "operator": "Operatur"
+ },
+ "reports": {
+  "ok": "✅ Jaħdem",
+  "broken": "🔇 Miksur",
+  "blocked": "🚧 Imblukkat"
+ },
+ "landing": {
+  "headline": "Is-sinjal jagħmel ħoss? Il-lift jaħdem?",
+  "lead": "Sinjali tat-traffiku bil-ħoss, art tattili u lifts pubbliċi fir-Rumanija, kif immarkati f’OpenStreetMap, flimkien mar-rapporti tan-nies.",
+  "cards": [
+   [
+    "🦯",
+    "Biex iddur",
+    "Filtri għas-sinjali tal-ħoss, art tattili u lifts."
+   ],
+   [
+    "🔇",
+    "Il-ħsarat tal-lum",
+    "Irrapporta fl-app sinjal sieket jew lift wieqaf."
+   ]
+  ],
+  "faq": [
+   [
+    "Il-lista kompluta?",
+    "Le. Jidhru biss postijiet immarkati f’OpenStreetMap; punt nieqes ma jfissirx li l-faċilità nieqsa."
+   ],
+   [
+    "Rapport jasal għand il-kunsill?",
+    "Le. Jarawha l-utenti tal-app; għat-tiswijiet għarraf lil min jamministra."
+   ]
+  ]
+ },
+ "notice": "Id-data tista’ tkun żbaljata jew qadima. Qatt tistrieħ fuq l-app biex taqsam triq.",
+ "values": {
+  "yes": "iva",
+  "no": "le",
+  "limited": "limitat",
+  "incorrect": "żbaljat",
+  "walk": "sinjal biex timxi",
+  "locate": "ton ta’ orjentament",
+  "crossing": "qsim",
+  "traffic_signals": "dwal tat-traffiku",
+  "elevator": "lift",
+  "platform": "pjattaforma"
+ },
+ "filters": {
+  "sound": "🔊 Sinjal tal-ħoss",
+  "tactile": "🦯 Art tattili",
+  "lift": "🛗 Lifts"
+ }
+}

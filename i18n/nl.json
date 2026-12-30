@@ -1,0 +1,60 @@
+{
+ "tagline": "makkelijkere oversteken en liften",
+ "singular": "Punt",
+ "fields": {
+  "traffic_signals:sound": "Geluidssignaal",
+  "tactile_paving": "Geleidelijnen",
+  "highway": "Type",
+  "wheelchair": "Rolstoeltoegang",
+  "operator": "Exploitant"
+ },
+ "reports": {
+  "ok": "✅ Werkt",
+  "broken": "🔇 Kapot",
+  "blocked": "🚧 Geblokkeerd"
+ },
+ "landing": {
+  "headline": "Piept het licht? Werkt de lift?",
+  "lead": "Rateltikkers, geleidelijnen en openbare liften in Roemenië uit OpenStreetMap, plus meldingen van mensen.",
+  "cards": [
+   [
+    "🦯",
+    "Je verplaatsen",
+    "Filters voor geluidssignalen, geleidelijnen en liften."
+   ],
+   [
+    "🔇",
+    "Storingen van vandaag",
+    "Meld in de app een stil signaal of een stilstaande lift."
+   ]
+  ],
+  "faq": [
+   [
+    "Is de lijst compleet?",
+    "Nee. Alleen plekken uit OpenStreetMap verschijnen; een ontbrekend punt betekent niet dat de voorziening ontbreekt."
+   ],
+   [
+    "Komt een melding bij de gemeente?",
+    "Nee. App-gebruikers zien het; meld reparaties bij de beheerder."
+   ]
+  ]
+ },
+ "notice": "Gegevens kunnen fout of oud zijn. Vertrouw nooit op de app om een straat over te steken.",
+ "values": {
+  "yes": "ja",
+  "no": "nee",
+  "limited": "beperkt",
+  "incorrect": "onjuist",
+  "walk": "loopsignaal",
+  "locate": "oriëntatietoon",
+  "crossing": "oversteekplaats",
+  "traffic_signals": "verkeerslichten",
+  "elevator": "lift",
+  "platform": "perron"
+ },
+ "filters": {
+  "sound": "🔊 Geluidssignaal",
+  "tactile": "🦯 Geleidelijnen",
+  "lift": "🛗 Liften"
+ }
+}

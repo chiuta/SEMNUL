@@ -1,0 +1,60 @@
+{
+ "tagline": "trasrianta agus ardaitheoirí níos fusa",
+ "singular": "Pointe",
+ "fields": {
+  "traffic_signals:sound": "Comhartha inchloiste",
+  "tactile_paving": "Pábháil thadhaill",
+  "highway": "Cineál",
+  "wheelchair": "Rochtain do chathaoir rothaí",
+  "operator": "Oibreoir"
+ },
+ "reports": {
+  "ok": "✅ Ag obair",
+  "broken": "🔇 Briste",
+  "blocked": "🚧 Bactha"
+ },
+ "landing": {
+  "headline": "An mbípeann an solas? An bhfuil an t-ardaitheoir ag obair?",
+  "lead": "Soilse tráchta inchloiste, pábháil thadhaill agus ardaitheoirí poiblí sa Rómáin, mar atá in OpenStreetMap, móide tuairiscí ó dhaoine.",
+  "cards": [
+   [
+    "🦯",
+    "Ag dul thart",
+    "Scagairí do chomharthaí inchloiste, pábháil thadhaill agus ardaitheoirí."
+   ],
+   [
+    "🔇",
+    "Lochtanna an lae inniu",
+    "Tuairiscigh comhartha ciúin nó ardaitheoir stoptha san aip."
+   ]
+  ],
+  "faq": [
+   [
+    "An bhfuil an liosta iomlán?",
+    "Ní thaispeántar ach áiteanna in OpenStreetMap; ní chiallaíonn pointe ar iarraidh go bhfuil an áis ar iarraidh."
+   ],
+   [
+    "An sroicheann tuairisc halla an bhaile?",
+    "Ní shroicheann. Feiceann úsáideoirí na haipe é; le haghaidh deisiúchán, inis don reáchtálaí."
+   ]
+  ]
+ },
+ "notice": "D’fhéadfadh sonraí a bheith mícheart nó sean. Ná braith riamh ar an aip chun sráid a thrasnú.",
+ "values": {
+  "yes": "tá",
+  "no": "níl",
+  "limited": "teoranta",
+  "incorrect": "mícheart",
+  "walk": "comhartha siúil",
+  "locate": "ton aimsithe",
+  "crossing": "trasrian",
+  "traffic_signals": "soilse tráchta",
+  "elevator": "ardaitheoir",
+  "platform": "ardán"
+ },
+ "filters": {
+  "sound": "🔊 Comhartha inchloiste",
+  "tactile": "🦯 Pábháil thadhaill",
+  "lift": "🛗 Ardaitheoirí"
+ }
+}

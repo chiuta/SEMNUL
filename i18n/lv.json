@@ -1,0 +1,60 @@
+{
+ "tagline": "vieglākas pārejas un lifti",
+ "singular": "Punkts",
+ "fields": {
+  "traffic_signals:sound": "Skaņas signāls",
+  "tactile_paving": "Taktilās joslas",
+  "highway": "Tips",
+  "wheelchair": "Pieejams ratiņkrēslā",
+  "operator": "Apsaimniekotājs"
+ },
+ "reports": {
+  "ok": "✅ Darbojas",
+  "broken": "🔇 Bojāts",
+  "blocked": "🚧 Aizšķērsots"
+ },
+ "landing": {
+  "headline": "Vai signāls pīkst? Vai lifts strādā?",
+  "lead": "Skaņas luksofori, taktilās joslas un publiskie lifti Rumānijā pēc OpenStreetMap, kā arī cilvēku ziņojumi.",
+  "cards": [
+   [
+    "🦯",
+    "Pārvietošanās",
+    "Filtri skaņas signāliem, taktilajām joslām un liftiem."
+   ],
+   [
+    "🔇",
+    "Šodienas bojājumi",
+    "Ziņo lietotnē par klusu signālu vai stāvošu liftu."
+   ]
+  ],
+  "faq": [
+   [
+    "Vai saraksts ir pilnīgs?",
+    "Nē. Redzamas tikai OpenStreetMap atzīmētās vietas; trūkstošs punkts nenozīmē, ka iespējas nav."
+   ],
+   [
+    "Vai ziņojums nonāk pašvaldībā?",
+    "Nē. To redz lietotnes lietotāji; par remontu ziņo apsaimniekotājam."
+   ]
+  ]
+ },
+ "notice": "Dati var būt kļūdaini vai veci. Šķērsojot ielu, nekad nepaļaujies uz lietotni.",
+ "values": {
+  "yes": "jā",
+  "no": "nē",
+  "limited": "ierobežota",
+  "incorrect": "nepareizs",
+  "walk": "zaļās gaismas signāls",
+  "locate": "orientācijas signāls",
+  "crossing": "pāreja",
+  "traffic_signals": "luksofors",
+  "elevator": "lifts",
+  "platform": "perons"
+ },
+ "filters": {
+  "sound": "🔊 Skaņas signāls",
+  "tactile": "🦯 Taktilās joslas",
+  "lift": "🛗 Lifti"
+ }
+}
